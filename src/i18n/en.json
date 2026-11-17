@@ -1,0 +1,149 @@
+{
+  "_note": "English texts. Values go into the HTML as they are: write &, < and \" as HTML entities. Page descriptions at most 160 characters, titles at most 70 (the build checks).",
+
+  "strings": {
+    "app": "Yumuş",
+    "plus": "Yumuş Plus",
+    "store_name": "Yumuş: Slime Simulator &amp; ASMR",
+    "app_summary": "An offline slime-making game for iPhone and iPad with no ads: a digital slime workshop where colours mix like real paint, plus eight calming antistress toys. It collects no personal data.",
+    "currency": "USD",
+    "pop_it": "Push-pop board",
+    "pop_it_app": "Pop It",
+    "kinetic_sand": "Sand Tray",
+    "bubble_sheet": "Bubble Sheet",
+    "anchor_parents": "parents",
+    "og_image": "assets/img/og-image-en.png",
+    "og_image_alt": "Yumuş: a lilac slime and the words “On the App Store”",
+    "og_line1": "An offline slime-making game with",
+    "og_line2": "real colour mixing. No ads.",
+    "coming_soon": "On the App Store",
+    "skip": "Skip to content",
+    "nav_label": "Main menu",
+    "home_label": "home",
+    "nav_guide": "Make slime",
+    "nav_types": "Types",
+    "nav_videos": "Videos",
+    "nav_guide_long": "How to make slime",
+    "nav_types_long": "Types of slime",
+    "nav_videos_long": "Slime videos",
+    "lang_menu_label": "Language",
+    "crumb_home": "Home",
+    "crumbs_label": "You are here",
+    "footer_tagline": "A slime-making game with no ads, no subscriptions and no data collection.",
+    "footer_nav_label": "Footer menu",
+    "footer_press": "Press",
+    "footer_privacy": "Privacy",
+    "footer_support": "Support",
+    "footer_contact": "Contact",
+    "footer_note": "This site uses no cookies, no analytics and no third-party requests.",
+    "footer_trademarks": "Apple, the App Store, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries.",
+    "cta_title": "Knead the slime with your own fingers",
+    "cta_text": "Yumuş is free to download; no ads, no subscription and no internet needed.",
+    "cta_button": "Download on the App Store",
+    "videos_list_label": "Slime videos",
+    "videos_h1": "Slime videos",
+    "videos_lead": "Short, satisfying slime videos recorded on Yumuş's own screen: a paint shower, slime making, 12 textures, soap cutting and a sand tray.",
+    "videos_about_h2": "How were these videos made?",
+    "videos_about_body": "<p>They are all screen recordings of Yumuş in the iPad simulator; the interface was cropped out and there is no sound. In some videos a part was sped up or slowed down, and that video's page says so. There is no real slime, paint, soap or sand in them: everything you see is the app's real-time simulation.</p><p>In the app, every touch has its own sound and haptic feel. If you want to make real slime, see the safe recipes and warnings on the <a href=\"{{link_guide}}\">how to make slime</a> page.</p>",
+    "video_note": "Silent screen recording from the app",
+    "video_back": "← All slime videos",
+    "video_slug_make": "making-slime",
+    "video_slug_types": "slime-textures",
+    "video_slug_soap": "soap-cutting",
+    "video_slug_sand": "sand-tray"
+  },
+
+  "pages": {
+    "home": {
+      "out": "en/index.html",
+      "title": "Yumuş: Slime-Making Game for iPhone · Offline, No Ads",
+      "description": "Yumuş is an offline slime-making game for iPhone and iPad with no ads: pour paint, mix, stretch and fold. Eight calming toys too; no data collected."
+    },
+    "guide": {
+      "out": "en/how-to-make-slime/index.html",
+      "crumb": "How to make slime",
+      "title": "How to Make Slime: In the App and Borax-Free at Home",
+      "description": "How to make slime: step by step in the Yumuş app, plus two borax-free recipes for home (cornstarch and psyllium slime) with safety notes."
+    },
+    "types": {
+      "out": "en/types-of-slime/index.html",
+      "crumb": "Types of slime",
+      "title": "Types of Slime: Glossy, Cloud, Butter, Clear and More · Yumuş",
+      "description": "Glossy, clear, cloud, butter, avalanche, jelly, icee, crunchy and sand slime: 12 types of slime, what they are made with and how they behave in Yumuş."
+    },
+    "videos": {
+      "out": "en/slime-videos/index.html",
+      "crumb": "Slime videos",
+      "title": "Satisfying Slime Videos · Yumuş",
+      "description": "Satisfying slime videos from Yumuş: a paint shower, slime making, 12 slime textures, soap cutting and a sand tray, all recorded on the app's own screen."
+    },
+    "press": {
+      "out": "en/press/index.html",
+      "crumb": "Press",
+      "title": "Press and Fact Sheet · Yumuş",
+      "description": "Verified facts about Yumuş: platform, price, privacy, languages, features, images and videos. For press, reviewers and list makers."
+    },
+    "support": {
+      "out": "en/support/index.html",
+      "src": "pages/en/support.html",
+      "crumb": "Support",
+      "title": "Support · Yumuş",
+      "description": "Questions about Yumuş Plus, restoring purchases, Family Sharing, sound settings, recipe codes and refunds."
+    },
+    "privacy": {
+      "out": "en/privacy/index.html",
+      "src": "pages/en/privacy.html",
+      "crumb": "Privacy",
+      "title": "Privacy Policy · Yumuş",
+      "description": "Yumuş collects no personal data. Settings and jars stay on your device."
+    }
+  },
+
+  "videos": {
+    "boya-yagmuru": {
+      "slug": "paint-shower",
+      "title": "Paint shower: colour and glitter rain onto a slime",
+      "page_title": "Slime Video: Paint Shower and Folding · Yumuş",
+      "description": "Pink, turquoise and purple paint rain onto a white slime with glitter, beads and foam; then it's folded into one colour. A satisfying slime video from Yumuş.",
+      "card": "Colours and glitter fall drop by drop; the slime is folded into purple.",
+      "lead": "Six paint colours and five add-ins land one by one on a white slime. An unseen finger swirls them, then the slime is folded again and again until it turns one even purple.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">What happens in the video</h2><ol><li><strong>0:00</strong> A white, glossy slime.</li><li><strong>0:01–0:08</strong> Pink, turquoise, lilac, fuchsia, sky blue and purple paint, with glitter, beads, foam, sequins and charms falling in between.</li><li><strong>0:09</strong> The colours swirl into a whirl.</li><li><strong>0:12</strong> The slime is folded from every side (this part is sped up 3.4 times).</li><li><strong>0:15</strong> The finished slime: one even purple with the add-ins spread all through (slightly slowed down).</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">How to make it in the app</h2><p>It was recorded in Yumuş's Show mode, which hides the interface; the colours and add-ins were poured at set spots. You make the same slime yourself in the Workshop: choose and pour the colours, add the add-ins, then mix and fold with two fingers in the Play Area. Every paint and add-in in the video is in the free version.</p><p>For the steps, see <a href=\"{{link_guide}}\">how to make slime</a>.</p></section>"
+    },
+    "slime-yapimi": {
+      "slug": "making-slime",
+      "title": "Making slime: pour, mix, decorate",
+      "page_title": "Making Slime Video: Pour, Mix, Decorate · Yumuş",
+      "description": "Blue and yellow paint mix into green, then glitter and beads go into a pink and turquoise slime. Slime making in Yumuş, in one short video.",
+      "card": "Blue and yellow make green; then glitter and beads go in.",
+      "lead": "Two quick slimes: first blue and yellow paint are poured and folded into a marbled green; then glitter and beads go into a pink and turquoise slime.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">What happens in the video</h2><ol><li><strong>0:00</strong> Blue paint is poured onto a white slime, then yellow.</li><li><strong>0:02</strong> The slime is folded; the colours marble and start turning green. Because the colours mix like real paint, blue and yellow make green, not grey.</li><li><strong>0:07</strong> A new slime: turquoise and pink paint.</li><li><strong>0:09</strong> Glitter, beads and sequins go in, and the slime is folded.</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">How to make it in the app</h2><p>It was recorded on the Workshop screen with the buttons around it cropped out; the speed was not changed. In the Workshop, pick a paint from the shelf and pour it, mix with your finger and add add-ins from the lower shelf. Activator, Glue and Lotion change the feel.</p><p>All the steps, plus two borax-free recipes for home, are on the <a href=\"{{link_guide}}\">how to make slime</a> page.</p></section>"
+    },
+    "slime-dokulari": {
+      "slug": "slime-textures",
+      "title": "12 slime textures in one video",
+      "page_title": "Types of Slime Video: 12 Textures Side by Side · Yumuş",
+      "description": "Glossy, clear, cloud, butter, avalanche, jelly, icee, crunchy, sand, snow cloud, holo clear and shimmer slime, kneaded with one paint: 12 textures compared.",
+      "card": "From glossy to crunchy: 12 textures kneaded with the same paint.",
+      "lead": "The same pink and turquoise paint is kneaded into 12 different slime textures in turn. Each one stands out by its surface, its shine and how it behaves when kneaded.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Textures in the video</h2><ol><li><strong>0:00</strong> Glossy</li><li><strong>0:01</strong> Clear</li><li><strong>0:03</strong> Cloud</li><li><strong>0:05</strong> Butter</li><li><strong>0:07</strong> Avalanche</li><li><strong>0:09</strong> Jelly</li><li><strong>0:11</strong> Icee</li><li><strong>0:13</strong> Crunchy</li><li><strong>0:15</strong> Sand slime</li><li><strong>0:17</strong> Snow cloud</li><li><strong>0:19</strong> Holo clear</li><li><strong>0:21</strong> Shimmer</li></ol><p>The first five are free; the other seven come with Yumuş Plus. Cloud and butter slime tear in places when kneaded, just like the real thing.</p></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">About the textures</h2><p>Recorded in Show mode, with the speed unchanged; each texture is shown for a few seconds. What each texture is made with in real life and how it behaves in the app is on the <a href=\"{{link_types}}\">types of slime</a> page.</p></section>"
+    },
+    "sabun-kesme": {
+      "slug": "soap-cutting",
+      "title": "Soap cutting (ASMR)",
+      "page_title": "Soap Cutting Video (ASMR) · Yumuş",
+      "description": "A pink rose soap bar is sliced with a knife and every slice tips onto the board. A calming soap cutting video from Yumuş's Cutting Board game.",
+      "card": "A rose soap bar is sliced; the slices tip onto the board.",
+      "lead": "A pink rose soap bar with raised lettering is sliced thin with a knife; each slice tips over onto the board under its own weight.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Cutting Board</h2><p>The Cutting Board is one of the eight calming toys in Yumuş. The free version has rose and lavender soap, a sponge and a straight knife, and you choose thin, medium or thick slices. Yumuş Plus adds honeycomb, glass and marble blocks, blue and green sponges, a sand block, chalk, a wavy knife, a wire cutter and a mandoline.</p><p>The video is silent; in the app, every material has its own cutting sound. It was recorded with autoplay, with the speed unchanged.</p></section><section class=\"doc-section\" aria-labelledby=\"v-safe\"><h2 id=\"v-safe\">About real soap cutting</h2><p>Soap cutting videos online use real knives, which are dangerous for children. In Yumuş, both the knife and the soap are digital.</p></section>"
+    },
+    "kum-tablasi": {
+      "slug": "sand-tray",
+      "title": "Drawing patterns in a sand tray",
+      "page_title": "Sand Tray Video: Drawing Patterns in Sand · Yumuş",
+      "description": "A stick draws rings in the sand and a turning arm smooths the surface again. A calming sand video from Yumuş's Sand Tray game.",
+      "card": "Rings are drawn in the sand; a turning arm smooths it.",
+      "lead": "On a round tray, a stick draws rings and waves in the sand; then the turning arm smooths the sand flat again.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Sand Tray</h2><p>In the Sand Tray you draw in the sand with your finger: sand piles up in front of the stick and smooths out behind it. The free version has a sand colour and 3 trays (circle, square, hexagon). Yumuş Plus adds 9 sand colours, heart and star trays, bamboo, marble and glass rims, double and spiral bars, and a night mode.</p><p>The video is silent and its speed was not changed; in the app you hear the sand rustle.</p></section>"
+    }
+  }
+}

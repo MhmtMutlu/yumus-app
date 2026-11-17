@@ -1,0 +1,135 @@
+{
+  "_note": "German texts. Values go into the HTML as they are: write &, < and \" as HTML entities. Page descriptions at most 160 characters, titles at most 70 (the build checks).",
+
+  "strings": {
+    "app": "Yumuş",
+    "plus": "Yumuş Plus",
+    "store_name": "Yumuş: Schleim Spiele &amp; ASMR",
+    "app_summary": "Ein Slime-Spiel für iPhone und iPad, offline und ohne Werbung: eine digitale Slime-Werkstatt, in der sich die Farben wie echte Farbe mischen, dazu acht beruhigende Antistress-Spielzeuge. Es sammelt keine personenbezogenen Daten.",
+    "currency": "EUR",
+    "pop_it": "Plopp-Brett",
+    "pop_it_app": "Pop It",
+    "kinetic_sand": "Sandtablett",
+    "bubble_sheet": "Luftpolsterfolie",
+    "anchor_parents": "eltern",
+    "og_image": "assets/img/og-image-de.png",
+    "og_image_alt": "Yumuş: ein fliederfarbener Slime und die Worte „Laden im App Store“",
+    "og_line1": "Ein Offline-Slime-Spiel mit",
+    "og_line2": "echter Farbmischung. Ohne Werbung.",
+    "coming_soon": "Laden im App Store",
+    "skip": "Zum Inhalt springen",
+    "nav_label": "Hauptmenü",
+    "home_label": "Startseite",
+    "nav_guide": "Slime machen",
+    "nav_types": "Arten",
+    "nav_videos": "Videos",
+    "nav_guide_long": "Slime selber machen",
+    "nav_types_long": "Slime-Arten",
+    "nav_videos_long": "Slime-Videos",
+    "lang_menu_label": "Sprache",
+    "crumb_home": "Startseite",
+    "crumbs_label": "Du bist hier",
+    "footer_tagline": "Ein Slime-Spiel ohne Werbung, ohne Abo und ohne Datenerfassung.",
+    "footer_nav_label": "Fußzeilenmenü",
+    "footer_press": "Presse",
+    "footer_privacy": "Datenschutz (Englisch)",
+    "footer_support": "Hilfe (Englisch)",
+    "footer_contact": "Kontakt",
+    "footer_note": "Diese Website verwendet keine Cookies, keine Analyse-Tools und keine Inhalte von Drittanbietern.",
+    "footer_trademarks": "Apple, App Store, iPhone und iPad sind Marken der Apple Inc., die in den USA und weiteren Ländern eingetragen sind.",
+    "cta_title": "Knete den Slime mit deinen eigenen Fingern",
+    "cta_text": "Yumuş kannst du kostenlos laden – ohne Werbung, ohne Abo und ohne Internet.",
+    "cta_button": "Laden im App Store",
+    "videos_list_label": "Slime-Videos",
+    "videos_h1": "Slime-Videos",
+    "videos_lead": "Kurze, befriedigende Slime-Videos, direkt auf dem Bildschirm von Yumuş aufgenommen: ein Farbregen, Slime machen, 12 Texturen, Seife schneiden und ein Sandtablett.",
+    "videos_about_h2": "Wie sind diese Videos entstanden?",
+    "videos_about_body": "<p>Alle Videos sind Bildschirmaufnahmen von Yumuş im iPad-Simulator; die Bedienelemente wurden weggeschnitten, und es gibt keinen Ton. In manchen Videos wurde ein Teil beschleunigt oder verlangsamt; das steht dann auf der Seite des jeweiligen Videos. Darin gibt es keinen echten Slime, keine echte Farbe, keine echte Seife und keinen echten Sand: Alles, was du siehst, ist die Echtzeit-Simulation der App.</p><p>In der App hat jede Berührung ihren eigenen Klang und ihr eigenes Haptik-Feedback. Wenn du echten Slime machen möchtest, findest du sichere Rezepte und Warnhinweise auf der Seite <a href=\"{{link_guide}}\">Slime selber machen</a>.</p>",
+    "video_note": "Stumme Bildschirmaufnahme aus der App",
+    "video_back": "← Alle Slime-Videos",
+    "video_slug_make": "slime-machen",
+    "video_slug_types": "slime-texturen",
+    "video_slug_soap": "seife-schneiden",
+    "video_slug_sand": "sandtablett"
+  },
+
+  "pages": {
+    "home": {
+      "out": "de/index.html",
+      "title": "Yumuş: Slime-Spiel für iPhone · Offline, ohne Werbung",
+      "description": "Yumuş: Slime-Spiel für iPhone und iPad, offline und ohne Werbung. Farbe gießen, mischen, ziehen, falten; dazu acht beruhigende Spielzeuge. Keine Datenerfassung."
+    },
+    "guide": {
+      "out": "de/slime-selber-machen/index.html",
+      "crumb": "Slime selber machen",
+      "title": "Slime selber machen: in der App und ohne Borax zu Hause",
+      "description": "Slime selber machen: Schritt für Schritt in der App Yumuş, dazu zwei Rezepte ohne Borax für zu Hause (Maisstärke und Flohsamen) mit Sicherheitshinweisen."
+    },
+    "types": {
+      "out": "de/slime-arten/index.html",
+      "crumb": "Slime-Arten",
+      "title": "Slime-Arten: Glossy, Cloud, Butter, Clear und mehr · Yumuş",
+      "description": "Slime-Arten: Glossy, Clear, Cloud, Butter, Avalanche, Jelly, Icee, Crunchy, Sand – 12 Texturen, woraus sie bestehen und wie sie sich in Yumuş verhalten."
+    },
+    "videos": {
+      "out": "de/slime-videos/index.html",
+      "crumb": "Slime-Videos",
+      "title": "Befriedigende Slime-Videos · Yumuş",
+      "description": "Befriedigende Slime-Videos aus Yumuş: Farbregen, Slime machen, 12 Slime-Texturen, Seife schneiden und Sandtablett, aufgenommen auf dem Bildschirm der App."
+    },
+    "press": {
+      "out": "de/presse/index.html",
+      "crumb": "Presse",
+      "title": "Presse und Faktenblatt · Yumuş",
+      "description": "Geprüfte Fakten zu Yumuş: Plattform, Preis, Datenschutz, Sprachen, Funktionen, Bilder und Videos. Für Presse, Rezensionen und App-Listen."
+    }
+  },
+
+  "videos": {
+    "boya-yagmuru": {
+      "slug": "farbregen",
+      "title": "Farbregen: Farbe und Glitzer regnen auf einen Slime",
+      "page_title": "Slime-Video: Farbregen und Falten · Yumuş",
+      "description": "Rosa, türkise und lila Farbe regnet mit Glitzer, Perlen und Schaum auf weißen Slime, der dann zu einem Farbton gefaltet wird. Ein befriedigendes Slime-Video.",
+      "card": "Farben und Glitzer fallen Tropfen für Tropfen; dann wird der Slime gefaltet, bis er lila ist.",
+      "lead": "Sechs Farben und fünf Zutaten landen nacheinander auf einem weißen Slime. Ein unsichtbarer Finger verwirbelt sie, dann wird der Slime immer wieder gefaltet, bis er ein gleichmäßiges Lila ist.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Was im Video passiert</h2><ol><li><strong>0:00</strong> Ein weißer, glänzender Slime.</li><li><strong>0:01–0:08</strong> Farbe in Rosa, Türkis, Flieder, Fuchsia, Himmelblau und Lila; dazwischen fallen Glitzer, Perlen, Schaum, Pailletten und Charms.</li><li><strong>0:09</strong> Die Farben verwirbeln zu einem Strudel.</li><li><strong>0:12</strong> Der Slime wird von allen Seiten gefaltet (dieser Teil ist 3,4-fach beschleunigt).</li><li><strong>0:15</strong> Der fertige Slime: ein gleichmäßiges Lila, die Zutaten überall verteilt (leicht verlangsamt).</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">So machst du ihn in der App</h2><p>Aufgenommen im Showmodus von Yumuş, der die Bedienelemente ausblendet; Farben und Zutaten wurden an festgelegten Stellen gegossen. Denselben Slime machst du selbst in der Werkstatt: Farben auswählen und gießen, Zutaten hinzufügen, dann auf der Spielfläche mit zwei Fingern mischen und falten. Alle Farben und Zutaten aus dem Video gibt es in der kostenlosen Version.</p><p>Die einzelnen Schritte findest du unter <a href=\"{{link_guide}}\">Slime selber machen</a>.</p></section>"
+    },
+    "slime-yapimi": {
+      "slug": "slime-machen",
+      "title": "Slime machen: gießen, mischen, verzieren",
+      "page_title": "Slime machen im Video: gießen, mischen, verzieren · Yumuş",
+      "description": "Blaue und gelbe Farbe mischen sich zu Grün, dann kommen Glitzer und Perlen in einen rosa-türkisen Slime. Slime machen in Yumuş, in einem kurzen Video.",
+      "card": "Aus Blau und Gelb wird Grün; dann kommen Glitzer und Perlen hinein.",
+      "lead": "Zwei schnelle Slimes: Zuerst werden blaue und gelbe Farbe gegossen und zu einem marmorierten Grün gefaltet, dann kommen Glitzer und Perlen in einen rosa-türkisen Slime.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Was im Video passiert</h2><ol><li><strong>0:00</strong> Blaue Farbe wird auf einen weißen Slime gegossen, dann gelbe.</li><li><strong>0:02</strong> Der Slime wird gefaltet; die Farben marmorieren und werden langsam grün. Weil sich die Farben wie echte Farbe mischen, wird aus Blau und Gelb Grün und nicht Grau.</li><li><strong>0:07</strong> Ein neuer Slime: türkise und rosa Farbe.</li><li><strong>0:09</strong> Glitzer, Perlen und Pailletten kommen hinein, und der Slime wird gefaltet.</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">So machst du ihn in der App</h2><p>Aufgenommen in der Werkstatt, die Knöpfe ringsum wurden weggeschnitten; die Geschwindigkeit wurde nicht verändert. Wähle in der Werkstatt eine Farbe aus dem Regal und gieße sie, mische mit dem Finger und füge Zutaten aus dem unteren Regal hinzu. Aktivator, Kleber und Lotion verändern die Konsistenz.</p><p>Alle Schritte und zwei Rezepte ohne Borax für zu Hause findest du auf der Seite <a href=\"{{link_guide}}\">Slime selber machen</a>.</p></section>"
+    },
+    "slime-dokulari": {
+      "slug": "slime-texturen",
+      "title": "12 Slime-Texturen in einem Video",
+      "page_title": "Slime-Arten im Video: 12 Texturen im Vergleich · Yumuş",
+      "description": "Glänzend, Klar, Wolke, Butter, Lawine, Gelee, Eisig, Knusprig, Sandschleim, Schneewolke, Holo-klar, Schimmer: 12 Slime-Texturen mit einer Farbe im Vergleich.",
+      "card": "Von glänzend bis knusprig: 12 Texturen, mit derselben Farbe geknetet.",
+      "lead": "Dieselbe rosa und türkise Farbe wird nacheinander in 12 verschiedene Slime-Texturen geknetet. Jede unterscheidet sich durch ihre Oberfläche, ihren Glanz und ihr Verhalten beim Kneten.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Texturen im Video</h2><ol><li><strong>0:00</strong> Glänzend</li><li><strong>0:01</strong> Klar</li><li><strong>0:03</strong> Wolke</li><li><strong>0:05</strong> Butter</li><li><strong>0:07</strong> Lawine</li><li><strong>0:09</strong> Gelee</li><li><strong>0:11</strong> Eisig</li><li><strong>0:13</strong> Knusprig</li><li><strong>0:15</strong> Sandschleim</li><li><strong>0:17</strong> Schneewolke</li><li><strong>0:19</strong> Holo-klar</li><li><strong>0:21</strong> Schimmer</li></ol><p>Die ersten fünf sind kostenlos, die anderen sieben gibt es mit Yumuş Plus. Wolken- und Butter-Slime reißen beim Kneten stellenweise ein, genau wie in echt.</p></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Über die Texturen</h2><p>Aufgenommen im Showmodus, mit unveränderter Geschwindigkeit; jede Textur ist ein paar Sekunden lang zu sehen. Woraus jede Textur in echt besteht und wie sie sich in der App verhält, steht auf der Seite <a href=\"{{link_types}}\">Slime-Arten</a>.</p></section>"
+    },
+    "sabun-kesme": {
+      "slug": "seife-schneiden",
+      "title": "Seife schneiden (ASMR)",
+      "page_title": "Seife schneiden im Video (ASMR) · Yumuş",
+      "description": "Ein rosa Stück Rosenseife wird mit dem Messer in Scheiben geschnitten, jede Scheibe kippt aufs Brett. Ein beruhigendes Video aus dem Schneidebrett von Yumuş.",
+      "card": "Ein Stück Rosenseife wird geschnitten; die Scheiben kippen aufs Brett.",
+      "lead": "Ein rosa Stück Rosenseife mit erhabener Schrift wird mit dem Messer in dünne Scheiben geschnitten; jede Scheibe kippt durch ihr eigenes Gewicht aufs Brett.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Schneidebrett</h2><p>Das Schneidebrett ist eines der acht beruhigenden Spielzeuge in Yumuş. In der kostenlosen Version gibt es Rosen- und Lavendelseife, einen Schwamm und ein gerades Messer, und du wählst dünne, mittlere oder dicke Scheiben. Yumuş Plus bringt Blöcke aus Honigwabe, Glas und Marmor, blaue und grüne Schwämme, einen Sandblock, Kreide, ein Wellenmesser, einen Drahtschneider und einen Gemüsehobel.</p><p>Das Video ist stumm; in der App hat jedes Material seinen eigenen Schneideklang. Es wurde im Autoplay-Modus aufgenommen, die Geschwindigkeit ist unverändert.</p></section><section class=\"doc-section\" aria-labelledby=\"v-safe\"><h2 id=\"v-safe\">Über echtes Seifenschneiden</h2><p>In Seifenschneide-Videos im Internet werden echte Messer benutzt, und die sind für Kinder gefährlich. In Yumuş sind Messer und Seife digital.</p></section>"
+    },
+    "kum-tablasi": {
+      "slug": "sandtablett",
+      "title": "Muster in ein Sandtablett zeichnen",
+      "page_title": "Sandtablett-Video: Muster in den Sand zeichnen · Yumuş",
+      "description": "Ein Stab zeichnet Ringe in den Sand, ein drehender Arm glättet die Oberfläche wieder. Ein beruhigendes Sand-Video aus dem Sandtablett von Yumuş.",
+      "card": "Ringe werden in den Sand gezeichnet; ein drehender Arm glättet ihn.",
+      "lead": "Auf einem runden Tablett zeichnet ein Stab Ringe und Wellen in den Sand; dann streicht der drehende Arm den Sand wieder glatt.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Sandtablett</h2><p>Im Sandtablett zeichnest du mit dem Finger in den Sand: Vor dem Stab türmt sich der Sand auf, dahinter wird er glatt. In der kostenlosen Version gibt es eine Sandfarbe und 3 Tabletts (Kreis, Quadrat, Sechseck). Yumuş Plus bringt 9 Sandfarben, Herz- und Sterntabletts, Ränder aus Bambus, Marmor und Glas, Doppel- und Spiralstäbe sowie einen Nachtmodus.</p><p>Das Video ist stumm, und die Geschwindigkeit wurde nicht verändert; in der App hörst du den Sand rieseln.</p></section>"
+    }
+  }
+}

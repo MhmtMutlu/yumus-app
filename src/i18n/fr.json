@@ -1,0 +1,135 @@
+{
+  "_note": "Textes en français. Values go into the HTML as they are: write &, < and \" as HTML entities. Page descriptions at most 160 characters, titles at most 70 (the build checks).",
+
+  "strings": {
+    "app": "Yumuş",
+    "plus": "Yumuş Plus",
+    "store_name": "Yumuş: Slime &amp; Jeux Antistress",
+    "app_summary": "Un jeu de slime hors ligne et sans pub pour iPhone et iPad : un atelier de slime numérique où les couleurs se mélangent comme de la vraie peinture, avec huit jouets antistress apaisants. Il ne collecte aucune donnée personnelle.",
+    "currency": "EUR",
+    "pop_it": "Plateau à bulles",
+    "pop_it_app": "Pop It",
+    "kinetic_sand": "Plateau de sable",
+    "bubble_sheet": "Papier bulle",
+    "anchor_parents": "parents",
+    "og_image": "assets/img/og-image-fr.png",
+    "og_image_alt": "Yumuş : un slime lilas et les mots « Télécharger dans l'App Store »",
+    "og_line1": "Jeu de slime hors ligne, sans pub",
+    "og_line2": "et un vrai mélange des couleurs.",
+    "coming_soon": "Télécharger dans l'App Store",
+    "skip": "Aller au contenu",
+    "nav_label": "Menu principal",
+    "home_label": "accueil",
+    "nav_guide": "Faire du slime",
+    "nav_types": "Types",
+    "nav_videos": "Vidéos",
+    "nav_guide_long": "Comment faire du slime",
+    "nav_types_long": "Types de slime",
+    "nav_videos_long": "Vidéos de slime",
+    "lang_menu_label": "Langue",
+    "crumb_home": "Accueil",
+    "crumbs_label": "Vous êtes ici",
+    "footer_tagline": "Un jeu de slime sans pub, sans abonnement et sans collecte de données.",
+    "footer_nav_label": "Menu du pied de page",
+    "footer_press": "Presse",
+    "footer_privacy": "Confidentialité (en anglais)",
+    "footer_support": "Aide (en anglais)",
+    "footer_contact": "Contact",
+    "footer_note": "Ce site n'utilise ni cookies, ni outils d'analyse, ni requêtes vers des tiers.",
+    "footer_trademarks": "Apple, l'App Store, iPhone et iPad sont des marques d'Apple Inc., déposées aux États-Unis et dans d'autres pays.",
+    "cta_title": "Pétrissez le slime du bout des doigts",
+    "cta_text": "Yumuş se télécharge gratuitement ; sans pub, sans abonnement et sans connexion Internet.",
+    "cta_button": "Télécharger dans l'App Store",
+    "videos_list_label": "Vidéos de slime",
+    "videos_h1": "Vidéos de slime",
+    "videos_lead": "Des vidéos de slime courtes et satisfaisantes, enregistrées sur l'écran même de Yumuş : une pluie de peinture, la fabrication d'un slime, 12 textures, du découpage de savon et un plateau de sable.",
+    "videos_about_h2": "Comment ces vidéos ont-elles été faites ?",
+    "videos_about_body": "<p>Toutes sont des enregistrements d'écran de Yumuş réalisés dans le simulateur iPad ; l'interface a été recadrée et il n'y a pas de son. Dans certaines vidéos, un passage a été accéléré ou ralenti, et la page de la vidéo le précise. Il n'y a ni vrai slime, ni peinture, ni savon, ni sable : tout ce que vous voyez est la simulation en temps réel de l'application.</p><p>Dans l'application, chaque toucher a son propre son et sa propre vibration. Si vous voulez faire du vrai slime, consultez les recettes sûres et les mises en garde de la page <a href=\"{{link_guide}}\">comment faire du slime</a>.</p>",
+    "video_note": "Enregistrement d'écran muet de l'application",
+    "video_back": "← Toutes les vidéos de slime",
+    "video_slug_make": "fabriquer-du-slime",
+    "video_slug_types": "textures-de-slime",
+    "video_slug_soap": "decoupage-de-savon",
+    "video_slug_sand": "plateau-de-sable"
+  },
+
+  "pages": {
+    "home": {
+      "out": "fr/index.html",
+      "title": "Yumuş : jeu de slime pour iPhone · Hors ligne, sans pub",
+      "description": "Yumuş, jeu de slime hors ligne et sans pub pour iPhone et iPad : versez la peinture, mélangez, étirez, pliez. Huit jouets apaisants, aucune donnée collectée."
+    },
+    "guide": {
+      "out": "fr/faire-du-slime/index.html",
+      "crumb": "Faire du slime",
+      "title": "Comment faire du slime : dans l'appli et sans borax à la maison",
+      "description": "Comment faire du slime : étape par étape dans l'appli Yumuş, et deux recettes sans borax à la maison (fécule de maïs, psyllium), avec conseils de sécurité."
+    },
+    "types": {
+      "out": "fr/types-de-slime/index.html",
+      "crumb": "Types de slime",
+      "title": "Types de slime : brillant, nuage, beurre, transparent… · Yumuş",
+      "description": "Slime brillant, transparent, nuage, beurre (butter), avalanche, gelée, givré, croquant, sable : 12 types de slime, leurs ingrédients et leur rendu dans Yumuş."
+    },
+    "videos": {
+      "out": "fr/videos-slime/index.html",
+      "crumb": "Vidéos de slime",
+      "title": "Vidéos de slime satisfaisantes · Yumuş",
+      "description": "Vidéos de slime satisfaisantes de Yumuş : pluie de peinture, fabrication de slime, 12 textures, découpage de savon et plateau de sable, filmés dans l'appli."
+    },
+    "press": {
+      "out": "fr/presse/index.html",
+      "crumb": "Presse",
+      "title": "Presse et fiche d'information · Yumuş",
+      "description": "Faits vérifiés sur Yumuş : plateforme, prix, confidentialité, langues, fonctionnalités, images et vidéos. Pour la presse, les testeurs et les sélections."
+    }
+  },
+
+  "videos": {
+    "boya-yagmuru": {
+      "slug": "pluie-de-peinture",
+      "title": "Pluie de peinture : couleurs et paillettes tombent sur un slime",
+      "page_title": "Vidéo de slime : pluie de peinture et pliage · Yumuş",
+      "description": "De la peinture rose, turquoise et violette tombe sur un slime blanc avec paillettes, perles et mousse, puis il est plié en une couleur. Vidéo de slime Yumuş.",
+      "card": "Couleurs et paillettes tombent goutte à goutte ; le slime est plié jusqu'au violet.",
+      "lead": "Six couleurs de peinture et cinq ajouts tombent un à un sur un slime blanc. Un doigt invisible les fait tourbillonner, puis le slime est plié encore et encore jusqu'à devenir d'un violet uniforme.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Ce qui se passe dans la vidéo</h2><ol><li><strong>0:00</strong> Un slime blanc et brillant.</li><li><strong>0:01–0:08</strong> De la peinture rose, turquoise, lilas, fuchsia, bleu ciel et violette, avec des paillettes, des perles, de la mousse, des sequins et des breloques qui tombent entre les couleurs.</li><li><strong>0:09</strong> Les couleurs tourbillonnent.</li><li><strong>0:12</strong> Le slime est plié de tous les côtés (ce passage est accéléré 3,4 fois).</li><li><strong>0:15</strong> Le slime terminé : un violet uniforme, avec les ajouts répartis partout (légèrement ralenti).</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Comment le faire dans l'appli</h2><p>La vidéo a été enregistrée en Mode spectacle, qui masque l'interface de Yumuş ; les couleurs et les ajouts ont été versés à des endroits fixés à l'avance. Vous pouvez faire le même slime dans l'Atelier : choisissez et versez les couleurs, mettez les ajouts, puis mélangez et pliez à deux doigts dans l'Aire de jeu. Toutes les peintures et tous les ajouts de la vidéo font partie de la version gratuite.</p><p>Pour les étapes, voir <a href=\"{{link_guide}}\">comment faire du slime</a>.</p></section>"
+    },
+    "slime-yapimi": {
+      "slug": "fabriquer-du-slime",
+      "title": "Fabriquer du slime : verser, mélanger, décorer",
+      "page_title": "Vidéo : fabriquer du slime, verser, mélanger, décorer · Yumuş",
+      "description": "Les peintures bleue et jaune se mélangent en vert, puis paillettes et perles rejoignent un slime rose et turquoise. Fabriquer du slime dans Yumuş, en une vidéo.",
+      "card": "Le bleu et le jaune donnent du vert ; puis on ajoute paillettes et perles.",
+      "lead": "Deux slimes express : d'abord, de la peinture bleue et jaune est versée puis pliée en un vert marbré ; ensuite, paillettes et perles rejoignent un slime rose et turquoise.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Ce qui se passe dans la vidéo</h2><ol><li><strong>0:00</strong> De la peinture bleue est versée sur un slime blanc, puis de la jaune.</li><li><strong>0:02</strong> Le slime est plié ; les couleurs se marbrent et commencent à virer au vert. Comme les couleurs se mélangent comme de la vraie peinture, le bleu et le jaune donnent du vert, et non du gris.</li><li><strong>0:07</strong> Un nouveau slime : peinture turquoise et rose.</li><li><strong>0:09</strong> Paillettes, perles et sequins sont ajoutés, et le slime est plié.</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Comment le faire dans l'appli</h2><p>La vidéo a été enregistrée sur l'écran Atelier, en recadrant les boutons autour ; la vitesse n'a pas été modifiée. Dans l'Atelier, choisissez une peinture sur l'étagère et versez-la, mélangez du doigt et prenez des ajouts sur l'étagère du bas. L'Activateur, la Colle et la Lotion changent la consistance.</p><p>Toutes les étapes, ainsi que deux recettes sans borax pour la maison, se trouvent sur la page <a href=\"{{link_guide}}\">comment faire du slime</a>.</p></section>"
+    },
+    "slime-dokulari": {
+      "slug": "textures-de-slime",
+      "title": "12 textures de slime en une vidéo",
+      "page_title": "Vidéo types de slime : 12 textures côte à côte · Yumuş",
+      "description": "Slime brillant, transparent, nuage, beurre, avalanche, gelée, givré, croquant, sable, nuage de neige, holo et scintillant : 12 textures, une seule peinture.",
+      "card": "Du brillant au croquant : 12 textures pétries avec la même peinture.",
+      "lead": "La même peinture rose et turquoise est pétrie tour à tour dans 12 textures de slime différentes. Chacune se distingue par sa surface, son éclat et sa façon de réagir quand on la pétrit.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Les textures de la vidéo</h2><ol><li><strong>0:00</strong> Brillant</li><li><strong>0:01</strong> Transparent</li><li><strong>0:03</strong> Nuage</li><li><strong>0:05</strong> Beurre</li><li><strong>0:07</strong> Avalanche</li><li><strong>0:09</strong> Gelée</li><li><strong>0:11</strong> Givré</li><li><strong>0:13</strong> Croquant</li><li><strong>0:15</strong> Slime sable</li><li><strong>0:17</strong> Nuage de neige</li><li><strong>0:19</strong> Holo transparent</li><li><strong>0:21</strong> Scintillant</li></ol><p>Les cinq premières sont gratuites ; les sept autres viennent avec Yumuş Plus. Les slimes nuage et beurre se déchirent par endroits quand on les pétrit, comme les vrais.</p></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">À propos des textures</h2><p>Vidéo enregistrée en Mode spectacle, sans modification de vitesse ; chaque texture apparaît quelques secondes. Avec quoi chaque texture est fabriquée en vrai et comment elle se comporte dans l'appli : tout est expliqué sur la page <a href=\"{{link_types}}\">types de slime</a>.</p></section>"
+    },
+    "sabun-kesme": {
+      "slug": "decoupage-de-savon",
+      "title": "Découpage de savon (ASMR)",
+      "page_title": "Vidéo de découpage de savon (ASMR) · Yumuş",
+      "description": "Un savon rose à la rose est tranché au couteau et chaque tranche bascule sur la planche. Vidéo relaxante de découpage de savon, tirée de la Planche à découper.",
+      "card": "Un savon à la rose est tranché ; les tranches basculent sur la planche.",
+      "lead": "Un savon rose à la rose, orné de lettres en relief, est tranché finement au couteau ; chaque tranche bascule sur la planche sous son propre poids.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Planche à découper</h2><p>La Planche à découper est l'un des huit jouets apaisants de Yumuş. La version gratuite propose un savon à la rose et un savon à la lavande, une éponge et un couteau droit, et vous choisissez des tranches fines, moyennes ou épaisses. Yumuş Plus ajoute des blocs rayon de miel, verre et marbre, des éponges bleue et verte, un bloc de sable, de la craie, un couteau ondulé, un fil à couper et une mandoline.</p><p>La vidéo est muette ; dans l'application, chaque matière a son propre son de découpe. Elle a été enregistrée en lecture automatique, sans modification de vitesse.</p></section><section class=\"doc-section\" aria-labelledby=\"v-safe\"><h2 id=\"v-safe\">À propos du vrai découpage de savon</h2><p>Les vidéos de découpage de savon qu'on trouve en ligne utilisent de vrais couteaux, dangereux pour les enfants. Dans Yumuş, le couteau comme le savon sont numériques.</p></section>"
+    },
+    "kum-tablasi": {
+      "slug": "plateau-de-sable",
+      "title": "Dessiner des motifs dans un plateau de sable",
+      "page_title": "Vidéo plateau de sable : dessiner dans le sable · Yumuş",
+      "description": "Un bâton trace des cercles dans le sable et un bras tournant lisse à nouveau la surface. Une vidéo de sable relaxante, tirée du Plateau de sable de Yumuş.",
+      "card": "Des cercles tracés dans le sable ; un bras tournant le lisse.",
+      "lead": "Sur un plateau rond, un bâton trace des cercles et des vagues dans le sable ; puis le bras tournant lisse de nouveau le sable.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Plateau de sable</h2><p>Dans le Plateau de sable, vous dessinez dans le sable du bout du doigt : le sable s'accumule devant le bâton et se lisse derrière lui. La version gratuite propose une couleur de sable et 3 plateaux (cercle, carré, hexagone). Yumuş Plus ajoute 9 couleurs de sable, des plateaux cœur et étoile, des bords bambou, marbre et verre, des barres double et spirale, et un mode nuit.</p><p>La vidéo est muette et sa vitesse n'a pas été modifiée ; dans l'application, on entend le sable bruisser.</p></section>"
+    }
+  }
+}

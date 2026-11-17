@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Destek · Yumuş</title>
 <meta name="description" content="Yumuş Plus, satın alımı geri yükleme, Aile Paylaşımı, ses ayarları, tarif kodu ve iade hakkında sık sorulan sorular.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#F7F2EC">
 <meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6829433720">
 <link rel="canonical" href="https://yumus.mm-apps.com/destek/">
 <link rel="alternate" hreflang="tr" href="https://yumus.mm-apps.com/destek/">
 <link rel="alternate" hreflang="en" href="https://yumus.mm-apps.com/en/support/">
@@ -20,7 +21,6 @@
 <meta property="og:description" content="Yumuş Plus, satın alımı geri yükleme, Aile Paylaşımı, ses ayarları, tarif kodu ve iade hakkında sık sorulan sorular.">
 <meta property="og:url" content="https://yumus.mm-apps.com/destek/">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://yumus.mm-apps.com/assets/img/og-image-tr.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -32,8 +32,149 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="../assets/fonts/Nunito.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=9942ea255b">
+<link rel="stylesheet" href="../assets/css/site.css?v=41c68e6ffd">
 <script src="../assets/js/slime.js?v=8fc1b82c65" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://yumus.mm-apps.com/#org",
+   "name": "mm-apps",
+   "url": "https://mm-apps.com/",
+   "email": "destek@mm-apps.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://yumus.mm-apps.com/#website",
+   "url": "https://yumus.mm-apps.com/",
+   "name": "Yumuş",
+   "inLanguage": [
+    "tr",
+    "en",
+    "de",
+    "fr",
+    "it",
+    "es"
+   ],
+   "publisher": {
+    "@id": "https://yumus.mm-apps.com/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://yumus.mm-apps.com/destek/#webpage",
+   "url": "https://yumus.mm-apps.com/destek/",
+   "name": "Destek · Yumuş",
+   "description": "Yumuş Plus, satın alımı geri yükleme, Aile Paylaşımı, ses ayarları, tarif kodu ve iade hakkında sık sorulan sorular.",
+   "inLanguage": "tr",
+   "isPartOf": {
+    "@id": "https://yumus.mm-apps.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://yumus.mm-apps.com/destek/#breadcrumb"
+   },
+   "dateModified": "2026-11-14",
+   "about": {
+    "@id": "https://yumus.mm-apps.com/#app"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Yumuş Plus nasıl açılır? Ebeveyn sorusu nedir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "“· Plus” işaretli kilitli bir öğeye dokunun ya da Ayarlar → Yumuş Plus → Her şeyi aç 'ı seçin. Önce ebeveyn kapısı gelir: “Anne ya da baba, cevabı sen yaz.” Ekrandaki çarpma işleminin sonucunu tuş takımıyla yazın. Üç yanlış cevaptan sonra soru 60 saniye kilitlenir. Ardından App Store kendi onayını (parola ya da Face ID) ister. Aile Paylaşımı'nda “Satın Almak İçin Sor” (Ask to Buy) açıksa satın alma, aile düzenleyicisinin onayını bekler; uygulamada “Ebeveyn onayı bekleniyor” yazar ve onaylanınca Plus kendiliğinden açılır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Satın alımı nasıl geri yüklerim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ayarlar → Yumuş Plus → Satın alımı geri yükle → Geri yükle . Aynı bağlantı Plus ekranının altında da var. Satın alırken kullandığınız Apple hesabıyla oturum açık olmalı. Geri yükleme bir şey satın almadığı için ebeveyn sorusu sormaz. Uygulamayı silip yeniden yüklediğinizde ya da yeni bir cihaza geçtiğinizde de bu yolu kullanın."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Aile Paylaşımı ile çalışır mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Yumuş Plus bir kere alınır; Aile Paylaşımı'nda satın alma paylaşımı açıksa aile grubundaki herkes (en fazla 6 kişi) Plus'ı ek ücret ödemeden kullanabilir. Diğer cihazlarda Satın alımı geri yükle 'ye dokunmanız yeterli. Biri aile grubundan ayrılırsa Plus o kişinin cihazında yeniden kilitlenir ve Plus seçimleri ücretsiz karşılıklarına döner; kavanozlar silinmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ses ve titreşimi nereden kapatırım?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ayarlar → His bölümünde “Sesler” ve “Titreşim” anahtarları ile ses seviyesi var. Her oyunun sağ üstündeki ses düğmesi de o oyunun ses panelini açar; oradan sesleri ve titreşimi ayrı ayrı açıp kapatabilirsiniz. Menülerde ve düğmelerde zaten ses yoktur; sesi yalnızca slime ve oyuncaklar çıkarır. Titreşim, destekleyen iPhone'larda çalışır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tarif kodu nasıl paylaşılır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Kavanozlar 'da bir kavanozun Tarif kartı düğmesine dokunun. Kartta kısa bir kod görünür (örneğin K7PQ-2XAB). Arkadaşınız kendi cihazında Kavanozlar → Tarif kodu gir 'e bu kodu yazıp Slime'ı yap 'a dokunursa aynı slime'ı yapar. Uygulamada paylaşım menüsü yoktur; kodu sesli okuyabilir ya da bir kâğıda yazabilirsiniz. Kod yalnızca renk ve doku bilgisi taşır, kişisel bilgi taşımaz. Tarifte Plus bir renk ya da doku varsa o slime Plus ile açılır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mola hatırlatıcısı nasıl çalışır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ayarlar → Aile → Mola hatırlatıcısı : Kapalı, 20 dk ya da 40 dk. Varsayılan 20 dakikadır. Süre dolunca sakin bir “Biraz ara ver” ekranı açılır ve çocuğu gözlerini dinlendirip balonla birlikte nefes almaya davet eder. “Devam et” ile oyuna dönülür. Hatırlatıcı bir kilit değildir; kesin süre sınırı için iPhone'un Ekran Süresi ayarlarını kullanabilirsiniz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Verilerim nerede tutuluyor? Uygulamayı silince ne olur?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ayarlar ve kavanozlar yalnızca cihazınızdaki dosyalarda tutulur. Hesap ya da sunucu yoktur; hiçbir şey bize gönderilmez ve cihazlar arasında eşitlenmez. Uygulamayı silince ayarlar ve kavanozlar da silinir. Yumuş Plus ise Apple hesabınıza bağlıdır; yeniden yükledikten sonra Satın alımı geri yükle ile geri gelir. Ayrıntılar gizlilik politikasında ."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "İade nasıl istenir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "App Store satın alımlarının iadesini Apple yönetir. reportaproblem.apple.com adresinde Apple hesabınızla oturum açıp satın alımı seçerek talep oluşturabilirsiniz; kararı Apple verir. İade onaylanırsa Plus yeniden kilitlenir ve Plus seçimleri ücretsiz karşılıklarına döner; kavanozlarınız silinmez."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hangi cihazlarda çalışır?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yumuş, iOS 26 ya da üstü olan iPhone ve iPad'lerde çalışır. App Store'dan indirilebilir."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://yumus.mm-apps.com/destek/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ana sayfa",
+     "item": "https://yumus.mm-apps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Destek",
+     "item": "https://yumus.mm-apps.com/destek/"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body class="page-doc">
 <a class="skip-link" href="#main">İçeriğe geç</a>
@@ -45,14 +186,27 @@
     </a>
     <nav class="site-nav" aria-label="Ana menü">
       <ul class="site-nav__list">
-        <li class="site-nav__item site-nav__item--section"><a href="../#ebeveynler">Ebeveynler için</a></li>
-        <li class="site-nav__item site-nav__item--section"><a href="../#plus">Plus</a></li>
-        <li class="site-nav__item"><a href="./">Destek</a></li>
-        <li class="site-nav__item"><a class="lang-switch" href="../en/support/" hreflang="en" lang="en" aria-label="Türkçe sayfaya geç">English</a></li>
+        <li class="site-nav__item site-nav__item--section"><a href="../slime-nasil-yapilir/">Slime yap</a></li>
+        <li class="site-nav__item site-nav__item--section"><a href="../slime-cesitleri/">Çeşitler</a></li>
+        <li class="site-nav__item"><a href="../slime-videolari/">Videolar</a></li>
+        <li class="site-nav__item">
+          <details class="lang-menu">
+            <summary><span class="visually-hidden">Dil: </span>TR</summary>
+            <ul class="lang-menu__list">
+<li><a href="./" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
+<li><a href="../en/support/" hreflang="en" lang="en">English</a></li>
+<li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="../it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+            </ul>
+          </details>
+        </li>
       </ul>
     </nav>
   </div>
 </header>
+<nav class="crumbs wrap" aria-label="Konum"><ol><li><a href="../">Ana sayfa</a></li><li aria-current="page">Destek</li></ol></nav>
 <main id="main" tabindex="-1">
 <article class="wrap doc" aria-labelledby="doc-title">
   <h1 id="doc-title">Destek</h1>
@@ -146,15 +300,18 @@
       <img src="../assets/img/app-icon.webp" width="48" height="48" alt="" loading="lazy">
       <div>
         <p class="site-footer__name">Yumuş</p>
-        <p class="site-footer__tagline">Reklamsız, aboneliksiz ve veri toplamayan bir slime atölyesi.</p>
+        <p class="site-footer__tagline">Reklamsız, aboneliksiz ve veri toplamayan bir slime yapma oyunu.</p>
       </div>
     </div>
     <nav aria-label="Alt menü">
       <ul class="site-footer__links">
-        <li><a href="../gizlilik/">Gizlilik</a></li>
+        <li><a href="../slime-nasil-yapilir/">Slime nasıl yapılır?</a></li>
+        <li><a href="../slime-cesitleri/">Slime çeşitleri</a></li>
+        <li><a href="../slime-videolari/">Slime videoları</a></li>
+        <li><a href="../basin/">Basın</a></li>
         <li><a href="./">Destek</a></li>
+        <li><a href="../gizlilik/">Gizlilik</a></li>
         <li><a href="mailto:destek@mm-apps.com">İletişim</a></li>
-        <li><a href="../en/support/" hreflang="en" lang="en">English</a></li>
       </ul>
     </nav>
     <div class="site-footer__legal">

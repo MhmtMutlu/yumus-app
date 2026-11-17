@@ -1,0 +1,150 @@
+{
+  "_note": "Türkçe metinler. Değerler HTML'e olduğu gibi girer: &, < ve \" için HTML karşılıklarını yazın. Sayfa açıklamaları en çok 160 karakter, başlıklar en çok 70 karakter (build denetler).",
+
+  "strings": {
+    "app": "Yumuş",
+    "plus": "Yumuş Plus",
+    "store_name": "Yumuş: Slime Yapma Oyunu",
+    "app_summary": "iPhone ve iPad için reklamsız, internetsiz bir slime yapma oyunu: renkleri gerçek boya gibi karışan bir dijital slime atölyesi ve sekiz rahatlatıcı antistres oyuncağı. Kişisel veri toplamaz.",
+    "currency": "TRY",
+    "pop_it": "Patlatma tablası",
+    "pop_it_app": "Pop It",
+    "kinetic_sand": "Kum Tablası",
+    "anchor_parents": "ebeveynler",
+    "og_image": "assets/img/og-image-tr.png",
+    "og_image_alt": "Yumuş: lila bir slime ve “App Store'da” yazısı",
+    "og_line1": "Reklamsız, internetsiz, gerçek renk",
+    "og_line2": "karıştırmalı slime yapma oyunu.",
+    "coming_soon": "App Store'da",
+    "skip": "İçeriğe geç",
+    "nav_label": "Ana menü",
+    "home_label": "ana sayfa",
+    "nav_guide": "Slime yap",
+    "nav_types": "Çeşitler",
+    "nav_videos": "Videolar",
+    "nav_guide_long": "Slime nasıl yapılır?",
+    "nav_types_long": "Slime çeşitleri",
+    "nav_videos_long": "Slime videoları",
+    "lang_menu_label": "Dil",
+    "crumb_home": "Ana sayfa",
+    "crumbs_label": "Konum",
+    "footer_tagline": "Reklamsız, aboneliksiz ve veri toplamayan bir slime yapma oyunu.",
+    "footer_nav_label": "Alt menü",
+    "footer_press": "Basın",
+    "footer_privacy": "Gizlilik",
+    "footer_support": "Destek",
+    "footer_contact": "İletişim",
+    "footer_note": "Bu site çerez, analitik ya da üçüncü taraf bağlantısı kullanmaz.",
+    "footer_trademarks": "Apple, App Store, iPhone ve iPad, Apple Inc.'in ABD ve diğer ülkelerde tescilli ticari markalarıdır.",
+    "cta_title": "Slime'ı kendi parmaklarınızla yoğurun",
+    "cta_text": "Yumuş ücretsiz indirilir; reklam, abonelik ve internet gerekmez.",
+    "cta_button": "App Store'dan indir",
+    "videos_list_label": "Slime videoları",
+    "videos_h1": "Slime videoları",
+    "videos_lead": "Tatmin edici slime videolarını sevenler için Yumuş'un kendi ekranından kısa kayıtlar: boya yağmuru, slime yapımı, 12 doku, sabun kesme ve kum tablası.",
+    "videos_about_h2": "Bu videolar nasıl çekildi?",
+    "videos_about_body": "<p>Hepsi Yumuş'un iPad simülatöründeki ekran kayıtlarıdır; arayüz kırpıldı ve ses yok. Bazı videolarda bir bölüm hızlandırıldı ya da yavaşlatıldı; bunu o videonun sayfasında yazdık. Videolarda gerçek slime, boya, sabun ya da kum yok: gördüğünüz her şey uygulamanın gerçek zamanlı simülasyonu.</p><p>Uygulamada her dokunuşun kendi sesi ve titreşimi vardır. Gerçek slime yapmak isterseniz <a href=\"{{link_guide}}\">slime nasıl yapılır</a> sayfasındaki güvenli tariflere ve uyarılara bakın.</p>",
+    "video_note": "Uygulamadan sessiz ekran kaydı",
+    "video_back": "← Tüm slime videoları",
+    "video_slug_make": "slime-yapimi",
+    "video_slug_types": "slime-dokulari",
+    "video_slug_soap": "sabun-kesme",
+    "video_slug_sand": "kum-tablasi",
+    "not_found_title": "Sayfa bulunamadı · Yumuş",
+    "not_found_description": "Aradığınız sayfa bulunamadı."
+  },
+
+  "pages": {
+    "home": {
+      "out": "index.html",
+      "title": "Yumuş: Slime Yapma Oyunu · Reklamsız ve İnternetsiz",
+      "description": "Yumuş, iPhone ve iPad için reklamsız, internetsiz bir slime yapma oyunu: boyayı dök, karıştır, yoğur. 8 antistres oyuncağı da var; veri toplamaz."
+    },
+    "guide": {
+      "out": "slime-nasil-yapilir/index.html",
+      "crumb": "Slime nasıl yapılır?",
+      "title": "Slime Nasıl Yapılır? Uygulamada ve Evde Boraksız Tarif",
+      "description": "Slime nasıl yapılır: Yumuş'ta adım adım dijital slime ve evde boraks içermeyen iki tarif (nişastalı ve psyllium slime), güvenlik uyarılarıyla."
+    },
+    "types": {
+      "out": "slime-cesitleri/index.html",
+      "crumb": "Slime çeşitleri",
+      "title": "Slime Çeşitleri: Parlak, Bulut, Tereyağı, Şeffaf · Yumuş",
+      "description": "Parlak, şeffaf, bulut, tereyağı, çığ, jöle, buzlu, çıtır ve kum slime: 12 slime çeşidi, gerçekte neyle yapıldıkları ve Yumuş'ta nasıl davrandıkları."
+    },
+    "videos": {
+      "out": "slime-videolari/index.html",
+      "crumb": "Slime videoları",
+      "title": "Slime Videoları: Tatmin Edici, Rahatlatıcı · Yumuş",
+      "description": "Yumuş'tan tatmin edici slime videoları: boya yağmuru, slime yapımı, 12 slime dokusu, sabun kesme ve kum tablası. Hepsi uygulamanın kendi ekranından."
+    },
+    "press": {
+      "out": "basin/index.html",
+      "crumb": "Basın",
+      "title": "Basın ve Kısa Bilgi · Yumuş",
+      "description": "Yumuş hakkında doğrulanmış bilgiler: platform, fiyat, gizlilik, diller, özellikler, görseller ve videolar. Basın ve liste hazırlayanlar için."
+    },
+    "support": {
+      "out": "destek/index.html",
+      "src": "pages/tr/destek.html",
+      "crumb": "Destek",
+      "title": "Destek · Yumuş",
+      "description": "Yumuş Plus, satın alımı geri yükleme, Aile Paylaşımı, ses ayarları, tarif kodu ve iade hakkında sık sorulan sorular."
+    },
+    "privacy": {
+      "out": "gizlilik/index.html",
+      "src": "pages/tr/gizlilik.html",
+      "crumb": "Gizlilik",
+      "title": "Gizlilik Politikası · Yumuş",
+      "description": "Yumuş hiçbir kişisel veri toplamaz. Ayarlar ve kavanozlar yalnızca cihazınızda kalır."
+    }
+  },
+
+  "videos": {
+    "boya-yagmuru": {
+      "slug": "boya-yagmuru",
+      "title": "Boya yağmuru: slime'a renk ve sim yağıyor",
+      "page_title": "Slime Videosu: Boya Yağmuru ve Katlama · Yumuş",
+      "description": "Beyaz bir slime'a pembe, turkuaz ve mor boya ile sim, boncuk ve köpük yağıyor; slime katlanıp tek renge dönüyor. Yumuş'tan tatmin edici slime videosu.",
+      "card": "Renkler ve simler damla damla düşer, slime katlanıp mora döner.",
+      "lead": "Beyaz bir slime'ın üstüne altı renk boya ve beş katkı tek tek düşüyor. Görünmeyen bir parmak onları girdap gibi karıştırıyor; slime defalarca katlanıp tek bir mor tona dönüyor.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Videoda ne oluyor?</h2><ol><li><strong>0:00</strong> Beyaz, parlak bir slime.</li><li><strong>0:01–0:08</strong> Pembe, turkuaz, lila, fuşya, gök mavisi ve mor boya; aralarında sim, boncuk, köpük, pul ve charm yağıyor.</li><li><strong>0:09</strong> Renkler girdap gibi karışıyor.</li><li><strong>0:12</strong> Slime her yönden katlanıyor (bu bölüm 3,4 kat hızlandırıldı).</li><li><strong>0:15</strong> Bitmiş slime: tek renk mor, katkılar her yere dağılmış (biraz yavaşlatıldı).</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Uygulamada nasıl yapılır?</h2><p>Kayıt, Yumuş'un arayüzü gizleyen Gösteri modunda alındı; renkler ve katkılar önceden belirlenmiş noktalara döküldü. Aynı slime'ı Atölye'de kendiniz yaparsınız: renkleri seçip dökün, katkıları ekleyin, sonra Oyun Alanı'nda iki parmakla karıştırıp katlayın. Videodaki bütün boyalar ve katkılar ücretsiz sürümde var.</p><p>Adım adım anlatım için <a href=\"{{link_guide}}\">slime nasıl yapılır</a> sayfasına bakın.</p></section>"
+    },
+    "slime-yapimi": {
+      "slug": "slime-yapimi",
+      "title": "Slime yapımı: dök, karıştır, süsle",
+      "page_title": "Slime Yapımı Videosu: Dök, Karıştır, Süsle · Yumuş",
+      "description": "Mavi ve sarı boya karışıp yeşile dönüyor, ardından pembe ve turkuaz bir slime'a sim ve boncuk ekleniyor. Yumuş'ta slime yapımı, kısa bir videoda.",
+      "card": "Mavi ile sarı yeşil olur; sonra sim ve boncuk eklenir.",
+      "lead": "İki kısa slime yapımı: önce mavi ve sarı boya dökülüp katlanıyor ve mermer desenli bir yeşile dönüyor; sonra pembe ve turkuaz bir slime'a sim ve boncuk ekleniyor.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Videoda ne oluyor?</h2><ol><li><strong>0:00</strong> Mavi boya beyaz slime'ın üstüne dökülüyor, ardından sarı.</li><li><strong>0:02</strong> Slime katlanıyor; renkler mermer desen yapıp yeşile dönmeye başlıyor. Renkler gerçek boya gibi karıştığı için mavi ile sarı griye değil, yeşile döner.</li><li><strong>0:07</strong> Yeni bir slime: turkuaz ve pembe boya.</li><li><strong>0:09</strong> Sim, boncuk ve pul ekleniyor, slime katlanıyor.</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Uygulamada nasıl yapılır?</h2><p>Kayıt Atölye ekranından alındı, çevresindeki düğmeler kırpıldı; hız değiştirilmedi. Atölye'de boyayı raftan seçip dökün, parmağınızla karıştırın, alttaki raftan katkı ekleyin. Kıvamı Aktivatör, Tutkal ve Losyon ile ayarlarsınız.</p><p>Bütün adımlar ve evde boraksız iki tarif <a href=\"{{link_guide}}\">slime nasıl yapılır</a> sayfasında.</p></section>"
+    },
+    "slime-dokulari": {
+      "slug": "slime-dokulari",
+      "title": "12 slime dokusu tek videoda",
+      "page_title": "Slime Çeşitleri Videosu: 12 Doku Yan Yana · Yumuş",
+      "description": "Parlak, şeffaf, bulut, tereyağı, çığ, jöle, buzlu, çıtır, kum, bulut-kar, holo şeffaf ve ışıltılı slime aynı boyayla yoğruluyor: 12 doku karşılaştırması.",
+      "card": "Parlaktan çıtıra 12 doku, aynı boyayla yoğruluyor.",
+      "lead": "Aynı pembe ve turkuaz boya, 12 farklı slime dokusunda sırayla yoğruluyor. Her doku yüzeyiyle, parlamasıyla ve yoğrulunca nasıl davrandığıyla ayrışıyor.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Videodaki dokular</h2><ol><li><strong>0:00</strong> Parlak</li><li><strong>0:01</strong> Şeffaf</li><li><strong>0:03</strong> Bulut</li><li><strong>0:05</strong> Tereyağı</li><li><strong>0:07</strong> Çığ</li><li><strong>0:09</strong> Jöle</li><li><strong>0:11</strong> Buzlu</li><li><strong>0:13</strong> Çıtır</li><li><strong>0:15</strong> Kum slime</li><li><strong>0:17</strong> Bulut-kar</li><li><strong>0:19</strong> Holo şeffaf</li><li><strong>0:21</strong> Işıltılı</li></ol><p>İlk beşi ücretsiz, diğer yedisi Yumuş Plus ile gelir. Bulut ve tereyağı slime yoğrulunca, gerçekteki gibi, yer yer kopar.</p></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Dokular hakkında</h2><p>Kayıtlar Gösteri modunda alındı, hız değiştirilmedi; her doku birkaç saniye gösteriliyor. Her dokunun gerçekte neyle yapıldığını ve uygulamada nasıl davrandığını <a href=\"{{link_types}}\">slime çeşitleri</a> sayfasında anlattık.</p></section>"
+    },
+    "sabun-kesme": {
+      "slug": "sabun-kesme",
+      "title": "Sabun kesme (ASMR)",
+      "page_title": "Sabun Kesme Videosu (ASMR) · Yumuş",
+      "description": "Pembe gül sabunu bıçakla dilimleniyor, her dilim tahtaya devriliyor. Yumuş'un Kesme Tahtası oyunundan rahatlatıcı bir sabun kesme videosu.",
+      "card": "Gül sabunu dilim dilim kesilir, dilimler tahtaya devrilir.",
+      "lead": "Üstünde kabartma yazı olan pembe gül sabunu bıçakla ince dilimlere ayrılıyor; her dilim kendi ağırlığıyla tahtaya devriliyor.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Kesme Tahtası</h2><p>Kesme Tahtası, Yumuş'taki sekiz rahatlatıcı oyuncaktan biri. Ücretsiz sürümde gül ve lavanta sabun, sünger ve düz bıçak var; dilim kalınlığını İnce, Orta ya da Kalın seçersiniz. Yumuş Plus bal peteği, cam ve mermer bloklar, mavi ve yeşil sünger, kum bloğu, tebeşir, dalgalı bıçak, tel kesici ve mandolin ekler.</p><p>Video sessizdir; uygulamada her malzemenin kendi kesme sesi vardır. Kayıt otomatik oynatmayla alındı, hız değiştirilmedi.</p></section><section class=\"doc-section\" aria-labelledby=\"v-safe\"><h2 id=\"v-safe\">Gerçek sabun kesme hakkında</h2><p>İnternetteki sabun kesme videolarında gerçek bıçak kullanılır; bu çocuklar için tehlikelidir. Yumuş'ta bıçak da sabun da dijitaldir.</p></section>"
+    },
+    "kum-tablasi": {
+      "slug": "kum-tablasi",
+      "title": "Kum tablasında desen çizme",
+      "page_title": "Kum Tablası Videosu: Kumda Desen Çizme · Yumuş",
+      "description": "Çubuk kumda iç içe halkalar çiziyor, dönen kol yüzeyi yeniden düzlüyor. Yumuş'un Kum Tablası oyunundan sakinleştirici bir kum videosu.",
+      "card": "Kumda halkalar çizilir, dönen kol yüzeyi düzler.",
+      "lead": "Yuvarlak bir tablada çubuk kumda iç içe halkalar ve dalgalar çiziyor; ardından dönen kol kumu yeniden pürüzsüz hâle getiriyor.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Kum Tablası</h2><p>Kum Tablası'nda parmağınızla kumda desen çizersiniz; çubuğun önünde kum birikir, arkasında yüzey düzleşir. Ücretsiz sürümde kum rengi ve daire, kare, altıgen olmak üzere 3 tabla var. Yumuş Plus 9 kum rengi, kalp ve yıldız tabla, bambu, mermer ve cam kenar, çift ve spiral çubuk ve gece modu ekler.</p><p>Video sessizdir ve hızı değiştirilmedi; uygulamada kumun hışırtısı duyulur.</p></section>"
+    }
+  }
+}

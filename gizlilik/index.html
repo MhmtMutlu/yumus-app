@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Gizlilik Politikası · Yumuş</title>
 <meta name="description" content="Yumuş hiçbir kişisel veri toplamaz. Ayarlar ve kavanozlar yalnızca cihazınızda kalır.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#F7F2EC">
 <meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6829433720">
 <link rel="canonical" href="https://yumus.mm-apps.com/gizlilik/">
 <link rel="alternate" hreflang="tr" href="https://yumus.mm-apps.com/gizlilik/">
 <link rel="alternate" hreflang="en" href="https://yumus.mm-apps.com/en/privacy/">
@@ -20,7 +21,6 @@
 <meta property="og:description" content="Yumuş hiçbir kişisel veri toplamaz. Ayarlar ve kavanozlar yalnızca cihazınızda kalır.">
 <meta property="og:url" content="https://yumus.mm-apps.com/gizlilik/">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:locale:alternate" content="en_US">
 <meta property="og:image" content="https://yumus.mm-apps.com/assets/img/og-image-tr.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -32,8 +32,75 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="../assets/fonts/Nunito.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=9942ea255b">
+<link rel="stylesheet" href="../assets/css/site.css?v=41c68e6ffd">
 <script src="../assets/js/slime.js?v=8fc1b82c65" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://yumus.mm-apps.com/#org",
+   "name": "mm-apps",
+   "url": "https://mm-apps.com/",
+   "email": "destek@mm-apps.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://yumus.mm-apps.com/#website",
+   "url": "https://yumus.mm-apps.com/",
+   "name": "Yumuş",
+   "inLanguage": [
+    "tr",
+    "en",
+    "de",
+    "fr",
+    "it",
+    "es"
+   ],
+   "publisher": {
+    "@id": "https://yumus.mm-apps.com/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://yumus.mm-apps.com/gizlilik/#webpage",
+   "url": "https://yumus.mm-apps.com/gizlilik/",
+   "name": "Gizlilik Politikası · Yumuş",
+   "description": "Yumuş hiçbir kişisel veri toplamaz. Ayarlar ve kavanozlar yalnızca cihazınızda kalır.",
+   "inLanguage": "tr",
+   "isPartOf": {
+    "@id": "https://yumus.mm-apps.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://yumus.mm-apps.com/gizlilik/#breadcrumb"
+   },
+   "dateModified": "2026-11-14",
+   "about": {
+    "@id": "https://yumus.mm-apps.com/#app"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://yumus.mm-apps.com/gizlilik/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ana sayfa",
+     "item": "https://yumus.mm-apps.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Gizlilik",
+     "item": "https://yumus.mm-apps.com/gizlilik/"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body class="page-doc">
 <a class="skip-link" href="#main">İçeriğe geç</a>
@@ -45,14 +112,27 @@
     </a>
     <nav class="site-nav" aria-label="Ana menü">
       <ul class="site-nav__list">
-        <li class="site-nav__item site-nav__item--section"><a href="../#ebeveynler">Ebeveynler için</a></li>
-        <li class="site-nav__item site-nav__item--section"><a href="../#plus">Plus</a></li>
-        <li class="site-nav__item"><a href="../destek/">Destek</a></li>
-        <li class="site-nav__item"><a class="lang-switch" href="../en/privacy/" hreflang="en" lang="en" aria-label="Türkçe sayfaya geç">English</a></li>
+        <li class="site-nav__item site-nav__item--section"><a href="../slime-nasil-yapilir/">Slime yap</a></li>
+        <li class="site-nav__item site-nav__item--section"><a href="../slime-cesitleri/">Çeşitler</a></li>
+        <li class="site-nav__item"><a href="../slime-videolari/">Videolar</a></li>
+        <li class="site-nav__item">
+          <details class="lang-menu">
+            <summary><span class="visually-hidden">Dil: </span>TR</summary>
+            <ul class="lang-menu__list">
+<li><a href="./" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
+<li><a href="../en/privacy/" hreflang="en" lang="en">English</a></li>
+<li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="../it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+            </ul>
+          </details>
+        </li>
       </ul>
     </nav>
   </div>
 </header>
+<nav class="crumbs wrap" aria-label="Konum"><ol><li><a href="../">Ana sayfa</a></li><li aria-current="page">Gizlilik</li></ol></nav>
 <main id="main" tabindex="-1">
 <article class="wrap doc" aria-labelledby="doc-title">
   <h1 id="doc-title">Yumuş Gizlilik Politikası</h1>
@@ -132,15 +212,18 @@
       <img src="../assets/img/app-icon.webp" width="48" height="48" alt="" loading="lazy">
       <div>
         <p class="site-footer__name">Yumuş</p>
-        <p class="site-footer__tagline">Reklamsız, aboneliksiz ve veri toplamayan bir slime atölyesi.</p>
+        <p class="site-footer__tagline">Reklamsız, aboneliksiz ve veri toplamayan bir slime yapma oyunu.</p>
       </div>
     </div>
     <nav aria-label="Alt menü">
       <ul class="site-footer__links">
-        <li><a href="./">Gizlilik</a></li>
+        <li><a href="../slime-nasil-yapilir/">Slime nasıl yapılır?</a></li>
+        <li><a href="../slime-cesitleri/">Slime çeşitleri</a></li>
+        <li><a href="../slime-videolari/">Slime videoları</a></li>
+        <li><a href="../basin/">Basın</a></li>
         <li><a href="../destek/">Destek</a></li>
+        <li><a href="./">Gizlilik</a></li>
         <li><a href="mailto:destek@mm-apps.com">İletişim</a></li>
-        <li><a href="../en/privacy/" hreflang="en" lang="en">English</a></li>
       </ul>
     </nav>
     <div class="site-footer__legal">

@@ -1,0 +1,28 @@
+# Yumuş
+
+> Yumuş, iPhone ve iPad için reklamsız ve internetsiz çalışan bir slime yapma oyunudur: renkleri gerçek boya gibi karışan bir dijital slime atölyesi ve sekiz rahatlatıcı antistres oyuncağı sunar; kişisel veri toplamaz. (EN: Yumuş is an offline slime-making game for iPhone and iPad with no ads: a digital slime workshop where colours mix like real paint, plus eight calming antistress toys. It collects no personal data.)
+
+Yumuş (App Store'da “Yumuş: Slime Yapma Oyunu”), {{company}} tarafından Türkiye'de geliştirilen bir iPhone ve iPad uygulamasıdır.
+
+## Bilgiler
+- Platform: iPhone ve iPad, iOS 26 / iPadOS 26 ve üstü
+- Fiyat: ücretsiz indirme; Yumuş Plus isteğe bağlı, tek seferlik satın alma; abonelik, sanal para ve reklam yok
+- Gizlilik: hesap, sunucu, analitik ve üçüncü taraf SDK yok; uygulama kişisel veri toplamaz
+- İnternet: gerekmez (yalnızca Plus satın alırken ya da geri yüklerken App Store'a bağlanılır)
+- Kategori: Oyunlar (Aile); App Store çocuklar bölümü, 9–11 yaş bandı
+- Diller: Türkçe, English, Deutsch, Français, Italiano, Español
+- Slime atölyesi: 41 renk (27 ücretsiz), 12 doku (5 ücretsiz: Parlak, Bulut, Tereyağı, Şeffaf, Çığ), 19 katkı (5 ücretsiz), Aktivatör / Tutkal / Losyon ile kıvam ayarı; Siparişler, Kazan, Slime'ı kurtar, kavanoz ve tarif kodu
+- Mini oyunlar: Patlatma tablası, Stres Mıknatısı, Kum Tablası, Baloncuk Naylonu, Kesme Tahtası, Zen Bahçesi, Nefes Balonu, Su Halkaları
+- Ebeveynler: satın alma öncesi ebeveyn sorusu, mola hatırlatıcısı, Aile Paylaşımı
+- Sürüm: 1.2 (Kasım 2026)
+- Web sitesindeki gerçek slime tarifleri boraks, borik asit ve lens solüsyonu içermez; yetişkin gözetimi ve güvenlik uyarılarıyla verilir
+- App Store: {{store_url}}
+- İletişim: {{email}}
+- Son güncelleme: {{updated_iso}}
+
+## Sayfalar
+
+{{pages}}
+
+## İsteğe bağlı
+- [Geliştirici](https://mm-apps.com/)

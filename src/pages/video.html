@@ -1,0 +1,13 @@
+<article class="wrap doc doc--wide" aria-labelledby="doc-title">
+  <h1 id="doc-title">{{video_title}}</h1>
+  <p class="lead">{{video_lead}}</p>
+  <figure class="video-player">
+    <video controls muted loop playsinline preload="metadata" poster="{{video_poster}}" width="{{video_size}}" height="{{video_size}}" aria-describedby="video-note">
+      <source src="{{video_src}}" type="video/mp4">
+    </video>
+    <figcaption id="video-note">{{video_seconds}} · {{video_note}}</figcaption>
+  </figure>
+  {{video_body}}
+  {{cta_block}}
+  <p class="doc__note"><a href="{{link_videos}}">{{video_back}}</a></p>
+</article>

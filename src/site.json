@@ -1,123 +1,67 @@
 {
+  "_note": "Site settings. Texts per language live in src/i18n/<lang>.json; page groups below tie one page's language versions together (hreflang, language menu, JSON-LD). facts: what the app does, used by the JSON-LD; every fact must also be said in the visible text. banned: regular expressions refused in titles, descriptions and text (legal pages excepted): trademarks the App Store texts avoid, superlatives and health claims (App Review 2.3.7, Kids category).",
   "base_url": "https://yumus.mm-apps.com/",
   "base_path": "/",
+  "x_default": "tr",
+  "indexnow_key": "eb4d6c2f70afce5ce7da007ca7710cae",
 
   "shared": {
     "store_url": "https://apps.apple.com/app/id6829433720",
+    "app_id": "6829433720",
     "email": "destek@mm-apps.com",
     "company": "mm-apps",
+    "company_url": "https://mm-apps.com/",
     "year": "2026",
-    "updated_iso": "2026-11-14"
+    "updated_iso": "2026-11-17",
+    "privacy_updated_iso": "2026-11-14",
+    "published_iso": "2026-11-17"
   },
 
-  "strings": {
-    "tr": {
-      "app": "Yumuş",
-      "plus": "Yumuş Plus",
-      "pop_it": "Pop It",
-      "kinetic_sand": "Kinetik Kum",
-      "og_locale": "tr_TR",
-      "og_locale_alt": "en_US",
-      "og_image": "assets/img/og-image-tr.png",
-      "og_image_alt": "Yumuş: lila bir slime ve “App Store'da” yazısı",
-      "og_line1": "Reklamsız, sürprizsiz, gerçek renk",
-      "og_line2": "karıştırmalı dijital slime atölyesi.",
-      "coming_soon": "App Store'da",
-      "lang_name": "Türkçe",
-      "switch_to": "Türkçe sayfaya geç",
-      "skip": "İçeriğe geç",
-      "nav_label": "Ana menü",
-      "home_label": "ana sayfa",
-      "nav_parents": "Ebeveynler için",
-      "nav_plus": "Plus",
-      "nav_support": "Destek",
-      "anchor_parents": "ebeveynler",
-      "footer_tagline": "Reklamsız, aboneliksiz ve veri toplamayan bir slime atölyesi.",
-      "footer_nav_label": "Alt menü",
-      "footer_privacy": "Gizlilik",
-      "footer_support": "Destek",
-      "footer_contact": "İletişim",
-      "footer_note": "Bu site çerez, analitik ya da üçüncü taraf bağlantısı kullanmaz.",
-      "footer_trademarks": "Apple, App Store, iPhone ve iPad, Apple Inc.'in ABD ve diğer ülkelerde tescilli ticari markalarıdır."
-    },
-    "en": {
-      "app": "Yumuş",
-      "plus": "Yumuş Plus",
-      "pop_it": "Pop It",
-      "kinetic_sand": "Sand Tray",
-      "og_locale": "en_US",
-      "og_locale_alt": "tr_TR",
-      "og_image": "assets/img/og-image-en.png",
-      "og_image_alt": "Yumuş: a lilac slime and the words “On the App Store”",
-      "og_line1": "A calm slime workshop with real",
-      "og_line2": "colour mixing. No ads, no surprises.",
-      "coming_soon": "On the App Store",
-      "lang_name": "English",
-      "switch_to": "Switch to the English page",
-      "skip": "Skip to content",
-      "nav_label": "Main menu",
-      "home_label": "home",
-      "nav_parents": "For parents",
-      "nav_plus": "Plus",
-      "nav_support": "Support",
-      "anchor_parents": "parents",
-      "footer_tagline": "A slime workshop with no ads, no subscriptions and no data collection.",
-      "footer_nav_label": "Footer menu",
-      "footer_privacy": "Privacy",
-      "footer_support": "Support",
-      "footer_contact": "Contact",
-      "footer_note": "This site uses no cookies, no analytics and no third-party requests.",
-      "footer_trademarks": "Apple, the App Store, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries."
-    }
+  "facts": {
+    "version": "1.2",
+    "operating_system": "iOS 26, iPadOS 26",
+    "app_languages": ["tr", "en", "de", "fr", "it", "es"],
+    "screenshots": ["assets/img/shots/atolye-karistir.webp", "assets/img/shots/oyun-alani.webp",
+                    "assets/img/shots/kesme-tahtasi.webp", "assets/img/shots/zen-bahcesi.webp"]
   },
 
-  "links": {
-    "tr": { "home": "tr-home", "privacy": "tr-privacy", "support": "tr-support" },
-    "en": { "home": "en-home", "privacy": "en-privacy", "support": "en-support" }
-  },
+  "languages": [
+    { "code": "tr", "name": "Türkçe", "short": "TR", "og_locale": "tr_TR" },
+    { "code": "en", "name": "English", "short": "EN", "og_locale": "en_US" },
+    { "code": "de", "name": "Deutsch", "short": "DE", "og_locale": "de_DE" },
+    { "code": "fr", "name": "Français", "short": "FR", "og_locale": "fr_FR" },
+    { "code": "it", "name": "Italiano", "short": "IT", "og_locale": "it_IT" },
+    { "code": "es", "name": "Español", "short": "ES", "og_locale": "es_ES" }
+  ],
 
-  "pages": [
-    {
-      "id": "tr-home", "lang": "tr", "layout": "layout.html", "src": "pages/tr/index.html", "out": "index.html",
-      "alternate": "en-home", "body_class": "page-home",
-      "title": "{{app}} · Reklamsız slime atölyesi ve rahatlatıcı oyunlar",
-      "description": "{{app}}, renkleri gerçek boya gibi karışan bir dijital slime atölyesi ve sekiz sakinleştirici mini oyun sunar. Reklam, abonelik ve veri toplama içermez; internet gerektirmez. App Store'da."
-    },
-    {
-      "id": "en-home", "lang": "en", "layout": "layout.html", "src": "pages/en/index.html", "out": "en/index.html",
-      "alternate": "tr-home", "body_class": "page-home",
-      "title": "{{app}} · An ad-free slime workshop and calming toys",
-      "description": "{{app}} is a digital slime workshop where colours mix like real paint, plus eight calming mini games. No ads, no subscriptions, no data collection, and no internet required. On the App Store."
-    },
-    {
-      "id": "tr-privacy", "lang": "tr", "layout": "layout.html", "src": "pages/tr/gizlilik.html", "out": "gizlilik/index.html",
-      "alternate": "en-privacy", "body_class": "page-doc",
-      "title": "Gizlilik Politikası · {{app}}",
-      "description": "{{app}} hiçbir kişisel veri toplamaz. Ayarlar ve kavanozlar yalnızca cihazınızda kalır."
-    },
-    {
-      "id": "en-privacy", "lang": "en", "layout": "layout.html", "src": "pages/en/privacy.html", "out": "en/privacy/index.html",
-      "alternate": "tr-privacy", "body_class": "page-doc",
-      "title": "Privacy Policy · {{app}}",
-      "description": "{{app}} collects no personal data. Settings and jars stay on your device."
-    },
-    {
-      "id": "tr-support", "lang": "tr", "layout": "layout.html", "src": "pages/tr/destek.html", "out": "destek/index.html",
-      "alternate": "en-support", "body_class": "page-doc",
-      "title": "Destek · {{app}}",
-      "description": "{{plus}}, satın alımı geri yükleme, Aile Paylaşımı, ses ayarları, tarif kodu ve iade hakkında sık sorulan sorular."
-    },
-    {
-      "id": "en-support", "lang": "en", "layout": "layout.html", "src": "pages/en/support.html", "out": "en/support/index.html",
-      "alternate": "tr-support", "body_class": "page-doc",
-      "title": "Support · {{app}}",
-      "description": "Questions about {{plus}}, restoring purchases, Family Sharing, sound settings, recipe codes and refunds."
-    },
-    {
-      "id": "not-found", "lang": "tr", "layout": "layout-404.html", "src": "pages/404.html", "out": "404.html",
-      "alternate": "", "body_class": "page-doc", "sitemap": false, "robots": "noindex",
-      "title": "Sayfa bulunamadı · {{app}}",
-      "description": "Aradığınız sayfa bulunamadı."
-    }
-  ]
+  "nav_groups": ["home", "guide", "types", "videos", "press", "support", "privacy"],
+
+  "groups": [
+    { "id": "home", "kind": "home", "src": "pages/{lang}/index.html", "body_class": "page-home" },
+    { "id": "guide", "kind": "article", "src": "pages/{lang}/guide.html", "parent": "home" },
+    { "id": "types", "kind": "article", "src": "pages/{lang}/types.html", "parent": "home" },
+    { "id": "videos", "kind": "videos", "src": "pages/videos.html", "parent": "home" },
+    { "id": "press", "kind": "about", "src": "pages/{lang}/press.html", "parent": "home" },
+    { "id": "support", "kind": "faq", "parent": "home", "updated": "2026-11-14" },
+    { "id": "privacy", "kind": "legal", "parent": "home", "updated": "2026-11-14" }
+  ],
+
+  "videos": [
+    { "id": "boya-yagmuru", "size": 960, "upload": "2026-11-17", "upload_datetime": "2026-11-17T12:00:00+03:00" },
+    { "id": "slime-yapimi", "size": 960, "upload": "2026-11-17", "upload_datetime": "2026-11-17T12:00:00+03:00" },
+    { "id": "slime-dokulari", "size": 960, "upload": "2026-11-17", "upload_datetime": "2026-11-17T12:00:00+03:00" },
+    { "id": "sabun-kesme", "size": 960, "upload": "2026-11-17", "upload_datetime": "2026-11-17T12:00:00+03:00" },
+    { "id": "kum-tablasi", "size": 960, "upload": "2026-11-17", "upload_datetime": "2026-11-17T12:00:00+03:00" }
+  ],
+
+  "banned": {
+    "all": ["Pop[ -]?It", "Kineti[ck] ?(Sand|Kum|Sable|Sabbia|Arena)", "Bubble ?Wrap", "Pluriball", "#1\\b",
+            "Super Slime Simulator"],
+    "tr": ["\\ben iyi\\b", "\\bgaranti", "\\bkaygı", "\\banksiyete", "\\bterapi", "\\btedavi", "\\botizm", "\\bDEHB\\b"],
+    "en": ["\\bbest\\b", "\\bguarantee", "\\banxiety\\b", "\\btherap", "\\bautis", "\\bADHD\\b", "\\bcures?\\b"],
+    "de": ["\\bbeste[nrs]?\\b", "\\bgarantiert", "\\bAngst", "\\bTherapie", "\\bAutismus", "\\bADHS\\b"],
+    "fr": ["\\bmeilleure?s?\\b", "\\bgaranti", "\\banxiété", "\\bthérapi", "\\bautis", "\\bTDAH\\b"],
+    "it": ["\\bmigliore\\b", "\\bmigliori\\b", "\\bgarantit", "\\bansia\\b", "\\bterapi", "\\bautis", "\\bADHD\\b"],
+    "es": ["\\bmejor(es)?\\b", "\\bgarantiza", "\\bansiedad\\b", "\\bterapi", "\\bautis", "\\bTDAH\\b"]
+  }
 }

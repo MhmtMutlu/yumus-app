@@ -1,0 +1,52 @@
+{
+  "_note": "Site videos cut by tools/web-videos.swift from the app's own iPad 13\" simulator takes (relax/app: store/tools/capture.py; header → src/rain.mov, showcase → showcase-src/texture-*.mov; the five free textures were taken with the same showcase scene, `-demo showcase texture:<id> -showMode -noTips -bigBlob`). Crops are [x, y from the top, side] in the 2064×2752 picture. Ids are the file names under assets/video and must match src/videos.json.",
+  "source_root": "../relax/app/store/output/creative",
+  "out_dir": "assets/video",
+  "fps": 30,
+  "videos": [
+    {
+      "id": "slime-yapimi", "size": 960, "bitrate": 3000000, "fade": 0.4, "poster": 6.2,
+      "segments": [
+        { "src": "src/mix.mov", "start": 8.6, "dur": 7.1, "crop": [210, 430, 1620] },
+        { "src": "src/addins.mov", "start": 7.8, "dur": 7.8, "crop": [210, 430, 1620] }
+      ]
+    },
+    {
+      "id": "boya-yagmuru", "size": 960, "bitrate": 3200000, "fade": 0.4, "poster": 9.5,
+      "segments": [
+        { "src": "src/rain.mov", "start": 12.4, "dur": 12.4, "crop": [172, 540, 1720] },
+        { "src": "src/rain.mov", "start": 24.8, "dur": 10.3, "speed": 3.4, "crop": [172, 540, 1720] },
+        { "src": "src/rain.mov", "start": 59.0, "dur": 2.4, "speed": 0.6, "crop": [172, 540, 1720] }
+      ]
+    },
+    {
+      "id": "slime-dokulari", "size": 960, "bitrate": 3000000, "fade": 0.35, "poster": 1.6,
+      "segments": [
+        { "src": "showcase-src/texture-glossy.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-clear.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-cloud.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-butter.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-avalanche.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-jelly.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-icee.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-crunchy.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-sand.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-cloudSnow.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-holoClear.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] },
+        { "src": "showcase-src/texture-shimmer.mov", "start": 16.0, "dur": 2.3, "crop": [230, 590, 1600] }
+      ]
+    },
+    {
+      "id": "sabun-kesme", "size": 960, "bitrate": 3000000, "fade": 0.4, "poster": 6.5,
+      "segments": [
+        { "src": "src/soap.mov", "start": 3.0, "dur": 10.6, "crop": [300, 360, 1680] }
+      ]
+    },
+    {
+      "id": "kum-tablasi", "size": 960, "bitrate": 3000000, "fade": 0.4, "poster": 3.0,
+      "segments": [
+        { "src": "src/sand.mov", "start": 3.0, "dur": 9.7, "crop": [232, 352, 1600] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+# Yumuş
+
+> Yumuş, iPhone ve iPad için reklamsız ve internetsiz çalışan bir slime yapma oyunudur: renkleri gerçek boya gibi karışan bir dijital slime atölyesi ve sekiz rahatlatıcı antistres oyuncağı sunar; kişisel veri toplamaz. (EN: Yumuş is an offline slime-making game for iPhone and iPad with no ads: a digital slime workshop where colours mix like real paint, plus eight calming antistress toys. It collects no personal data.)
+
+Yumuş (App Store'da “Yumuş: Slime Yapma Oyunu”), mm-apps tarafından Türkiye'de geliştirilen bir iPhone ve iPad uygulamasıdır.
+
+## Bilgiler
+- Platform: iPhone ve iPad, iOS 26 / iPadOS 26 ve üstü
+- Fiyat: ücretsiz indirme; Yumuş Plus isteğe bağlı, tek seferlik satın alma; abonelik, sanal para ve reklam yok
+- Gizlilik: hesap, sunucu, analitik ve üçüncü taraf SDK yok; uygulama kişisel veri toplamaz
+- İnternet: gerekmez (yalnızca Plus satın alırken ya da geri yüklerken App Store'a bağlanılır)
+- Kategori: Oyunlar (Aile); App Store çocuklar bölümü, 9–11 yaş bandı
+- Diller: Türkçe, English, Deutsch, Français, Italiano, Español
+- Slime atölyesi: 41 renk (27 ücretsiz), 12 doku (5 ücretsiz: Parlak, Bulut, Tereyağı, Şeffaf, Çığ), 19 katkı (5 ücretsiz), Aktivatör / Tutkal / Losyon ile kıvam ayarı; Siparişler, Kazan, Slime'ı kurtar, kavanoz ve tarif kodu
+- Mini oyunlar: Patlatma tablası, Stres Mıknatısı, Kum Tablası, Baloncuk Naylonu, Kesme Tahtası, Zen Bahçesi, Nefes Balonu, Su Halkaları
+- Ebeveynler: satın alma öncesi ebeveyn sorusu, mola hatırlatıcısı, Aile Paylaşımı
+- Sürüm: 1.2 (Kasım 2026)
+- Web sitesindeki gerçek slime tarifleri boraks, borik asit ve lens solüsyonu içermez; yetişkin gözetimi ve güvenlik uyarılarıyla verilir
+- App Store: https://apps.apple.com/app/id6829433720
+- İletişim: destek@mm-apps.com
+- Son güncelleme: 2026-11-17
+
+## Sayfalar
+
+### Türkçe
+- [Yumuş: Slime Yapma Oyunu · Reklamsız ve İnternetsiz](https://yumus.mm-apps.com/)
+- [Slime Nasıl Yapılır? Uygulamada ve Evde Boraksız Tarif](https://yumus.mm-apps.com/slime-nasil-yapilir/)
+- [Slime Çeşitleri: Parlak, Bulut, Tereyağı, Şeffaf · Yumuş](https://yumus.mm-apps.com/slime-cesitleri/)
+- [Slime Videoları: Tatmin Edici, Rahatlatıcı · Yumuş](https://yumus.mm-apps.com/slime-videolari/)
+- [Basın ve Kısa Bilgi · Yumuş](https://yumus.mm-apps.com/basin/)
+- [Destek · Yumuş](https://yumus.mm-apps.com/destek/)
+- [Gizlilik Politikası · Yumuş](https://yumus.mm-apps.com/gizlilik/)
+- [Slime Videosu: Boya Yağmuru ve Katlama · Yumuş](https://yumus.mm-apps.com/slime-videolari/boya-yagmuru/)
+- [Slime Yapımı Videosu: Dök, Karıştır, Süsle · Yumuş](https://yumus.mm-apps.com/slime-videolari/slime-yapimi/)
+- [Slime Çeşitleri Videosu: 12 Doku Yan Yana · Yumuş](https://yumus.mm-apps.com/slime-videolari/slime-dokulari/)
+- [Sabun Kesme Videosu (ASMR) · Yumuş](https://yumus.mm-apps.com/slime-videolari/sabun-kesme/)
+- [Kum Tablası Videosu: Kumda Desen Çizme · Yumuş](https://yumus.mm-apps.com/slime-videolari/kum-tablasi/)
+
+### English
+- [Yumuş: Slime-Making Game for iPhone · Offline, No Ads](https://yumus.mm-apps.com/en/)
+- [How to Make Slime: In the App and Borax-Free at Home](https://yumus.mm-apps.com/en/how-to-make-slime/)
+- [Types of Slime: Glossy, Cloud, Butter, Clear and More · Yumuş](https://yumus.mm-apps.com/en/types-of-slime/)
+- [Satisfying Slime Videos · Yumuş](https://yumus.mm-apps.com/en/slime-videos/)
+- [Press and Fact Sheet · Yumuş](https://yumus.mm-apps.com/en/press/)
+- [Support · Yumuş](https://yumus.mm-apps.com/en/support/)
+- [Privacy Policy · Yumuş](https://yumus.mm-apps.com/en/privacy/)
+- [Slime Video: Paint Shower and Folding · Yumuş](https://yumus.mm-apps.com/en/slime-videos/paint-shower/)
+- [Making Slime Video: Pour, Mix, Decorate · Yumuş](https://yumus.mm-apps.com/en/slime-videos/making-slime/)
+- [Types of Slime Video: 12 Textures Side by Side · Yumuş](https://yumus.mm-apps.com/en/slime-videos/slime-textures/)
+- [Soap Cutting Video (ASMR) · Yumuş](https://yumus.mm-apps.com/en/slime-videos/soap-cutting/)
+- [Sand Tray Video: Drawing Patterns in Sand · Yumuş](https://yumus.mm-apps.com/en/slime-videos/sand-tray/)
+
+### Deutsch
+- [Yumuş: Slime-Spiel für iPhone · Offline, ohne Werbung](https://yumus.mm-apps.com/de/)
+- [Slime selber machen: in der App und ohne Borax zu Hause](https://yumus.mm-apps.com/de/slime-selber-machen/)
+- [Slime-Arten: Glossy, Cloud, Butter, Clear und mehr · Yumuş](https://yumus.mm-apps.com/de/slime-arten/)
+- [Befriedigende Slime-Videos · Yumuş](https://yumus.mm-apps.com/de/slime-videos/)
+- [Presse und Faktenblatt · Yumuş](https://yumus.mm-apps.com/de/presse/)
+- [Slime-Video: Farbregen und Falten · Yumuş](https://yumus.mm-apps.com/de/slime-videos/farbregen/)
+- [Slime machen im Video: gießen, mischen, verzieren · Yumuş](https://yumus.mm-apps.com/de/slime-videos/slime-machen/)
+- [Slime-Arten im Video: 12 Texturen im Vergleich · Yumuş](https://yumus.mm-apps.com/de/slime-videos/slime-texturen/)
+- [Seife schneiden im Video (ASMR) · Yumuş](https://yumus.mm-apps.com/de/slime-videos/seife-schneiden/)
+- [Sandtablett-Video: Muster in den Sand zeichnen · Yumuş](https://yumus.mm-apps.com/de/slime-videos/sandtablett/)
+
+### Français
+- [Yumuş : jeu de slime pour iPhone · Hors ligne, sans pub](https://yumus.mm-apps.com/fr/)
+- [Comment faire du slime : dans l'appli et sans borax à la maison](https://yumus.mm-apps.com/fr/faire-du-slime/)
+- [Types de slime : brillant, nuage, beurre, transparent… · Yumuş](https://yumus.mm-apps.com/fr/types-de-slime/)
+- [Vidéos de slime satisfaisantes · Yumuş](https://yumus.mm-apps.com/fr/videos-slime/)
+- [Presse et fiche d'information · Yumuş](https://yumus.mm-apps.com/fr/presse/)
+- [Vidéo de slime : pluie de peinture et pliage · Yumuş](https://yumus.mm-apps.com/fr/videos-slime/pluie-de-peinture/)
+- [Vidéo : fabriquer du slime, verser, mélanger, décorer · Yumuş](https://yumus.mm-apps.com/fr/videos-slime/fabriquer-du-slime/)
+- [Vidéo types de slime : 12 textures côte à côte · Yumuş](https://yumus.mm-apps.com/fr/videos-slime/textures-de-slime/)
+- [Vidéo de découpage de savon (ASMR) · Yumuş](https://yumus.mm-apps.com/fr/videos-slime/decoupage-de-savon/)
+- [Vidéo plateau de sable : dessiner dans le sable · Yumuş](https://yumus.mm-apps.com/fr/videos-slime/plateau-de-sable/)
+
+### Italiano
+- [Yumuş: gioco slime per iPhone · Offline, senza pubblicità](https://yumus.mm-apps.com/it/)
+- [Come fare lo slime: nell'app e a casa senza borace](https://yumus.mm-apps.com/it/come-fare-lo-slime/)
+- [Tipi di slime: lucido, nuvola, burro, trasparente e altri · Yumuş](https://yumus.mm-apps.com/it/tipi-di-slime/)
+- [Video slime soddisfacenti · Yumuş](https://yumus.mm-apps.com/it/video-slime/)
+- [Stampa e scheda informativa · Yumuş](https://yumus.mm-apps.com/it/stampa/)
+- [Video slime: pioggia di colori e pieghe · Yumuş](https://yumus.mm-apps.com/it/video-slime/pioggia-di-colori/)
+- [Video come fare lo slime: versa, mescola, decora · Yumuş](https://yumus.mm-apps.com/it/video-slime/fare-lo-slime/)
+- [Video tipi di slime: 12 texture a confronto · Yumuş](https://yumus.mm-apps.com/it/video-slime/texture-dello-slime/)
+- [Video taglio del sapone (ASMR) · Yumuş](https://yumus.mm-apps.com/it/video-slime/taglio-del-sapone/)
+- [Video vassoio di sabbia: disegni nella sabbia · Yumuş](https://yumus.mm-apps.com/it/video-slime/vassoio-di-sabbia/)
+
+### Español
+- [Yumuş: juego de hacer slime para iPhone · Sin internet ni anuncios](https://yumus.mm-apps.com/es/)
+- [Cómo hacer slime: en la app y en casa sin bórax · Yumuş](https://yumus.mm-apps.com/es/como-hacer-slime/)
+- [Tipos de slime: brillante, nube, mantequilla, transparente · Yumuş](https://yumus.mm-apps.com/es/tipos-de-slime/)
+- [Vídeos de slime relajantes y satisfactorios · Yumuş](https://yumus.mm-apps.com/es/videos-de-slime/)
+- [Prensa y ficha técnica · Yumuş](https://yumus.mm-apps.com/es/prensa/)
+- [Vídeo de slime: lluvia de pintura y doblado · Yumuş](https://yumus.mm-apps.com/es/videos-de-slime/lluvia-de-pintura/)
+- [Vídeo de cómo hacer slime: verter, mezclar, decorar · Yumuş](https://yumus.mm-apps.com/es/videos-de-slime/hacer-slime/)
+- [Vídeo de tipos de slime: 12 texturas una tras otra · Yumuş](https://yumus.mm-apps.com/es/videos-de-slime/texturas-de-slime/)
+- [Vídeo de corte de jabón (ASMR) · Yumuş](https://yumus.mm-apps.com/es/videos-de-slime/corte-de-jabon/)
+- [Vídeo de bandeja de arena: dibujos en la arena · Yumuş](https://yumus.mm-apps.com/es/videos-de-slime/bandeja-de-arena/)
+
+## İsteğe bağlı
+- [Geliştirici](https://mm-apps.com/)

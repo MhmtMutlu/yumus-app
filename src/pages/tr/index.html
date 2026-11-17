@@ -1,15 +1,16 @@
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero__inner">
     <div class="hero__copy">
-      <p class="eyebrow"><span lang="en">iPhone</span> ve <span lang="en">iPad</span> için slime atölyesi</p>
-      <h1 id="hero-title" class="hero__title">{{app}}</h1>
+      <p class="eyebrow"><span lang="en">iPhone</span> ve <span lang="en">iPad</span> için</p>
+      <h1 id="hero-title" class="hero__title">{{app}}<span class="hero__kicker">Slime yapma oyunu</span></h1>
       <p class="hero__promise">Renkleri gerçek boya gibi karışan, dokunuşa gerçek bir malzeme gibi karşılık veren dijital slime atölyesi.</p>
-      <p class="hero__sub">Reklam, abonelik ve veri toplama yok. Puan ya da süre baskısı olmadan, yalnızca dokunmanın keyfi.</p>
+      <p class="hero__sub">Reklam, abonelik ve veri toplama yok; internet gerekmez. Puan ya da süre baskısı olmadan, yalnızca dokunmanın keyfi.</p>
       <p class="hero__cta"><a class="pill pill--primary" href="{{store_url}}" rel="noopener">App Store'dan indir</a></p>
       <p class="hero__note">iPhone ve iPad, iOS 26 ve üstü. Ücretsiz; {{plus}} tek seferlik.</p>
       <ul class="chip-row" aria-label="Kısaca">
         <li class="chip">Reklam yok</li>
         <li class="chip">Abonelik yok</li>
+        <li class="chip">İnternetsiz</li>
         <li class="chip">Veri toplanmaz</li>
       </ul>
     </div>
@@ -56,6 +57,22 @@
         <img src="{{root}}assets/img/layers/bottle_cap.webp" alt="" width="88" height="168">
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section section--tight" id="kisaca" aria-labelledby="about-title">
+  <div class="wrap about">
+    <h2 id="about-title">Kısaca {{app}}</h2>
+    <p class="answer">{{app}}, iPhone ve iPad için reklamsız ve internetsiz çalışan bir slime yapma oyunudur. Boyayı şişeden döküp parmağınızla karıştırırsınız; renkler gerçek boya gibi karışır, slime gerçek zamanlı bir malzeme simülasyonuyla akar, uzar ve katlanır. Yanında sabun kesme, kum tablası ve baloncuk naylonu gibi sekiz rahatlatıcı antistres oyuncağı vardır.</p>
+    <dl class="facts">
+      <dt>Cihaz</dt><dd>iPhone ve iPad, iOS 26 ya da iPadOS 26 ve üstü</dd>
+      <dt>Fiyat</dt><dd>Ücretsiz indirilir; isteğe bağlı {{plus}} tek seferlik satın almadır, abonelik yoktur</dd>
+      <dt>Reklam ve veri</dt><dd>Reklam, hesap, analitik ve üçüncü taraf yazılım yok; kayıtlar yalnızca cihazda kalır</dd>
+      <dt>İnternet</dt><dd>Gerekmez; yalnızca {{plus}} satın alınırken ya da geri yüklenirken App Store'a bağlanılır</dd>
+      <dt>Slime atölyesi</dt><dd>41 renk (27'si ücretsiz), 12 doku (5'i ücretsiz), 19 katkı (5'i ücretsiz), kıvam için Aktivatör, Tutkal ve Losyon</dd>
+      <dt>Dil</dt><dd>Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca</dd>
+      <dt>Geliştirici</dt><dd>{{company}}, Türkiye · sürüm 1.2</dd>
+    </dl>
   </div>
 </section>
 
@@ -126,9 +143,39 @@
       <div class="mix__copy">
         <h3>Mavi ve sarı, yeşil olur.</h3>
         <p>Renkler ekran ışığı gibi değil, gerçek pigmentler gibi karışır: mavi ile sarı griye değil, yeşile döner. Bunu, boya biliminde kullanılan spektral bir karışım modeli sağlar.</p>
-        <p>Ücretsiz sürümde 27 renk, 4 doku (Parlak, Bulut, Tereyağı, Şeffaf) ve 5 katkı malzemesi bulunur. Beğendiğiniz slime'ı kavanoza kaydedebilir, tarif koduyla arkadaşlarınızla paylaşabilirsiniz.</p>
+        <p>Ücretsiz sürümde 27 renk, 5 doku (Parlak, Bulut, Tereyağı, Şeffaf, Çığ), 5 katkı (sim, köpük, boncuk, charm, pul) ve kıvamı değiştiren 3 malzeme (Aktivatör, Tutkal, Losyon) bulunur. Beğendiğiniz slime'ı kavanoza kaydedebilir, tarif koduyla arkadaşlarınızla paylaşabilirsiniz. <a href="{{link_types}}">Slime çeşitlerine bakın</a>.</p>
       </div>
     </div>
+
+    <ul class="features features--grid">
+      <li class="feature">
+        <svg class="icon feature__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3.5" width="14" height="17" rx="3"/><path d="M9 8.5h6M9 12h6M9 15.5h4"/></svg>
+        <div><h3>Siparişler</h3><p>Hayvan arkadaşlar renk, doku ve katkısı belli slime'lar ister: kolaydan zora 36 sipariş, {{plus}} ile 36 sipariş daha. Tutturunca teşekkür notu gelir.</p></div>
+      </li>
+      <li class="feature">
+        <svg class="icon feature__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10h16l-1.5 8.5a2 2 0 0 1-2 1.5h-9a2 2 0 0 1-2-1.5z"/><path d="M8 10c0-3 1.8-5 4-5s4 2 4 5"/></svg>
+        <div><h3>Kazan</h3><p>Kavanozlardaki slime'ları tek kazanda karıştırıp yepyeni bir slime yapın (3 kavanoz, {{plus}} ile 6).</p></div>
+      </li>
+      <li class="feature">
+        <svg class="icon feature__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+        <div><h3>Slime'ı kurtar</h3><p>Yapışkan, cıvık ya da sert çıkmış bir slime'ı Aktivatör, Tutkal ve Losyon ile düzeltin; gerçek slime yapımındaki kıvam ayarının dijital karşılığı.</p></div>
+      </li>
+      <li class="feature">
+        <svg class="icon feature__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="14" rx="3"/><path d="M8 3.5h8v2.5H8z"/></svg>
+        <div><h3>Kavanoz ve tarif kodu</h3><p>Slime'ı desenini koruyarak kavanoza koyun. Tarif kartındaki kısa kodu yazan arkadaşınız aynı slime'ı kendi cihazında yapar.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section home-videos" id="videolar" aria-labelledby="videos-title">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow">Slime videoları</p>
+      <h2 id="videos-title">Uygulamanın kendi ekranından</h2>
+      <p class="lead">Boya yağmuru, karıştırma, 12 doku, sabun kesme ve kum: hepsi {{app}}'ın kendi ekranından. <a href="{{link_videos}}">Tüm slime videoları</a></p>
+    </header>
+    {{video_cards}}
   </div>
 </section>
 
@@ -157,7 +204,7 @@
       <li class="game game--sand">
         <div class="toy" aria-hidden="true"><img src="{{root}}assets/img/layers/sand.webp" alt="" width="360" height="237" loading="lazy"></div>
         <h3>{{kinetic_sand}}</h3>
-        <p>Kumda desen çizin; dönen çubuk yüzeyi yeniden düzler.</p>
+        <p>Kumda desen çizin; dönen çubuk yüzeyi yeniden düzler. <a href="{{link_videos}}{{video_slug_sand}}/">Videoyu izleyin</a></p>
       </li>
       <li class="game game--wrap">
         <div class="toy toy--wrap" aria-hidden="true">
@@ -166,24 +213,24 @@
           <span class="wrap-cell"><img src="{{root}}assets/img/layers/wrap_up_dark.webp" alt="" width="120" height="120" loading="lazy"><img src="{{root}}assets/img/layers/wrap_up.webp" alt="" width="120" height="120" loading="lazy"></span>
         </div>
         <h3>Baloncuk Naylonu</h3>
-        <p>Bitmeyen bir rulo, üç boyut; her baloncuk kendine özgü patlar.</p>
+        <p>Bitmeyen bir rulo, üç boyut; her baloncuk kendine özgü patlar. Kilit ve Söndür ile rulo durur ya da söner.</p>
       </li>
       <li class="game game--soap">
         <div class="toy" aria-hidden="true"><img src="{{root}}assets/img/layers/soapP.webp" alt="" width="320" height="210" loading="lazy"></div>
         <h3>Kesme Tahtası</h3>
-        <p>Kalıp sabun ve süngeri bıçakla dilimleyin; her dilim gerçekçi biçimde devrilir.</p>
+        <p>Kalıp sabun ve süngeri bıçakla dilimleyin; her dilim gerçekçi biçimde devrilir. <a href="{{link_videos}}{{video_slug_soap}}/">Videoyu izleyin</a></p>
       </li>
       <li class="game game--zen">
         <div class="toy" aria-hidden="true"><img src="{{root}}assets/img/layers/tray_furrow.webp" alt="" width="220" height="90" loading="lazy"></div>
         <h3>Zen Bahçesi</h3>
-        <p>Tırmıkla kumda iz açın, taş yerleştirin, dalgalar çizin.</p>
+        <p>Tırmıkla kumda iz açın; taş, yosun ve çakıl yerleştirin. Bahçenizi kaydedin (1 bahçe, {{plus}} ile 20).</p>
       </li>
       <li class="game game--breath">
         <div class="toy toy--balloon" aria-hidden="true">
           <span class="balloon"><span class="balloon__fill"></span><img src="{{root}}assets/img/layers/balloon_dark.webp" alt="" width="200" height="200" loading="lazy"><img src="{{root}}assets/img/layers/balloon_light.webp" alt="" width="200" height="200" loading="lazy"></span>
         </div>
         <h3>Nefes Balonu</h3>
-        <p>Balon büyürken nefes alın, küçülürken verin; 4-7-8 ve kutu nefesi.</p>
+        <p>Balon büyürken nefes alın, küçülürken verin; 4-7-8, kutu, yavaş ve “çiçeği kokla, mumu üfle” ritimleri.</p>
       </li>
       <li class="game game--water">
         <div class="toy" aria-hidden="true">
@@ -232,7 +279,7 @@
         </li>
         <li class="feature">
           <svg class="icon feature__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M11 18h2"/></svg>
-          <div><h3>Veri toplanmaz</h3><p>Hesap, sunucu ve analitik yoktur. Ayarlar ve kayıtlı slime'lar yalnızca cihazda saklanır. <a href="{{privacy}}">Gizlilik politikası</a></p></div>
+          <div><h3>Veri toplanmaz</h3><p>Hesap, sunucu ve analitik yoktur. Ayarlar ve kayıtlı slime'lar yalnızca cihazda saklanır. <a href="{{link_privacy}}">Gizlilik politikası</a></p></div>
         </li>
         <li class="feature">
           <svg class="icon feature__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10.5" rx="3"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg>
@@ -273,16 +320,18 @@
           <tr role="row"><th scope="col" role="columnheader">Oyun</th><th scope="col" role="columnheader">Ücretsiz</th><th scope="col" role="columnheader">Plus ile</th></tr>
         </thead>
         <tbody role="rowgroup">
-          <tr role="row"><th scope="row" role="rowheader">Atölye</th><td role="cell" data-label="Ücretsiz">27 renk, 5 katkı, 4 doku (Parlak, Bulut, Tereyağı, Şeffaf)</td><td role="cell" data-label="Plus ile">Aurora, altın ve karanlıkta parlayan boyalar, şeker serisi renkler; kar, gezegen, altın yaprak, inci ve yıldız tozu katkıları; jöle, kum slime ve bulut-kar dokuları</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Atölye</th><td role="cell" data-label="Ücretsiz">27 renk, 5 katkı, 5 doku (Parlak, Bulut, Tereyağı, Şeffaf, Çığ), Aktivatör, Tutkal, Losyon, günün tarifi</td><td role="cell" data-label="Plus ile">14 renk: Galaksi, Renk değiştiren, Holografik, 3 neon, Gül altın, Gümüş, Aurora, Altın, Parlayan ve şeker serisi; 14 katkı: kalp, yıldız konfeti, meyve dilimi, şeker serpintisi, jöle küp, holo pul, kelebek, holo sim, parlayan sim, kar, gezegen, altın yaprak, inci, yıldız tozu; 7 doku: Holo şeffaf, Işıltılı, Jöle, Kum slime, Bulut-kar, Buzlu, Çıtır</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Siparişler</th><td role="cell" data-label="Ücretsiz">36 sipariş, 3 müşteri</td><td role="cell" data-label="Plus ile">36 sipariş daha, 3 yeni müşteri</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Kazan ve Kurtar</th><td role="cell" data-label="Ücretsiz">Kazanda 3 kavanoz; yapışkan, akan ve sert slime kurtarma</td><td role="cell" data-label="Plus ile">Kazanda 6 kavanoz; jöle, buzlu ve çıtır slime kurtarma</td></tr>
           <tr role="row"><th scope="row" role="rowheader">Kavanozlar</th><td role="cell" data-label="Ücretsiz">8 kavanozluk raf, tarif kartı ve tarif kodu</td><td role="cell" data-label="Plus ile">60 kavanozluk raf</td></tr>
           <tr role="row"><th scope="row" role="rowheader">{{pop_it}}</th><td role="cell" data-label="Ücretsiz">6 tabla, 4 renk şeması, 3 boy</td><td role="cell" data-label="Plus ile">Galaksi, Neon Gece, Dinozor, Dev Tabla, Şeffaf Jöle, Gökkuşağı Kalp ve fotoğraftan tabla</td></tr>
           <tr role="row"><th scope="row" role="rowheader">Stres Mıknatısı</th><td role="cell" data-label="Ücretsiz">Hematit çift, 4 hareket</td><td role="cell" data-label="Plus ile">Altın ve bakır mıknatıs, üçlü, küre, kıvılcım, tok bas</td></tr>
           <tr role="row"><th scope="row" role="rowheader">{{kinetic_sand}}</th><td role="cell" data-label="Ücretsiz">Kum rengi, 3 tabla şekli</td><td role="cell" data-label="Plus ile">9 kum rengi, kalp ve yıldız tabla, bambu, mermer ve cam kenar, çift ve spiral çubuk, gece modu</td></tr>
-          <tr role="row"><th scope="row" role="rowheader">Baloncuk Naylonu</th><td role="cell" data-label="Ücretsiz">Şeffaf rulo, 3 boy</td><td role="cell" data-label="Plus ile">Pembe, mavi, gökkuşağı ve metalik rulolar, dev baloncuk, “hepsini ez”, mesajlı baloncuklar</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Baloncuk Naylonu</th><td role="cell" data-label="Ücretsiz">Şeffaf rulo, 3 boy, Kilit ve Söndür</td><td role="cell" data-label="Plus ile">Pembe, mavi, gökkuşağı ve metalik rulolar, dev baloncuk, “hepsini ez”, mesajlı baloncuklar</td></tr>
           <tr role="row"><th scope="row" role="rowheader">Kesme Tahtası</th><td role="cell" data-label="Ücretsiz">Gül ve lavanta sabun, sünger, düz bıçak</td><td role="cell" data-label="Plus ile">Bal, cam ve mermer sabun; mavi ve yeşil sünger, kum bloğu, tebeşir; dalgalı bıçak, tel kesici, mandolin</td></tr>
-          <tr role="row"><th scope="row" role="rowheader">Zen Bahçesi</th><td role="cell" data-label="Ücretsiz">Kum, 3 taş, tırmık</td><td role="cell" data-label="Plus ile">Siyah ve pembe kum, mermer taş, bambu, köprü, fener, 7 dişli tırmık, yağmur ve rüzgâr</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Zen Bahçesi</th><td role="cell" data-label="Ücretsiz">Kum, 3 taş, tırmık, yosun, çakıl; 1 kayıtlı bahçe</td><td role="cell" data-label="Plus ile">Siyah ve pembe kum, mermer taş, bambu, köprü, fener, çam, taş duvar, yol taşları, su taşı, sakura, kaya, 7 dişli tırmık, yağmur ve rüzgâr; 20 kayıtlı bahçe</td></tr>
           <tr role="row"><th scope="row" role="rowheader">Su Halkaları</th><td role="cell" data-label="Ücretsiz">Gölet, yağmur</td><td role="cell" data-label="Plus ile">Kristal su, gece gölü</td></tr>
-          <tr role="row"><th scope="row" role="rowheader">Nefes Balonu</th><td role="cell" data-label="Ücretsiz">3 ritim: 4-7-8, kutu, yavaş</td><td role="cell" data-label="Plus ile">Gün batımı balonu, uyku ritmi, göğüste nefes sensörü</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Nefes Balonu</th><td role="cell" data-label="Ücretsiz">4 ritim: 4-7-8, kutu, yavaş, çiçek ve mum</td><td role="cell" data-label="Plus ile">Gün batımı balonu, uyku ritmi, göğüste nefes sensörü</td></tr>
           <tr role="row"><th scope="row" role="rowheader">Sesler</th><td role="cell" data-label="Ücretsiz">Tüm oyun sesleri; ses ve titreşim aç/kapa</td><td role="cell" data-label="Plus ile">Her oyunda ortam sesi: yağmur, ocak başı, kütüphane</td></tr>
         </tbody>
       </table>
@@ -290,7 +339,9 @@
     <ul class="plus-notes">
       <li>Satın alma öncesinde ebeveyn onayı istenir.</li>
       <li>Aile Paylaşımı dahildir; satın alım her zaman geri yüklenebilir.</li>
-      <li>Fiyat, uygulama yayımlandığında App Store'da ülkenize göre gösterilir.</li>
+      <li>Kilitli bir öğeye dokununca önce slime'da nasıl göründüğünü gösteren kısa bir video açılır; bu ekranda fiyat ya da satın alma düğmesi yoktur.</li>
+      <li>Her gün bir Plus öğe, Atölye'de “Bugün” işaretiyle herkese ücretsiz açılır.</li>
+      <li>Fiyat App Store'da ülkenize göre gösterilir.</li>
     </ul>
   </div>
 </section>

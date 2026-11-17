@@ -1,0 +1,132 @@
+{
+  "_note": "Testi italiani. I valori finiscono nell'HTML così come sono: scrivi &, < e \" come entità HTML. Descrizioni delle pagine al massimo 160 caratteri, titoli al massimo 70 (il build lo controlla).",
+  "strings": {
+    "app": "Yumuş",
+    "plus": "Yumuş Plus",
+    "store_name": "Yumuş: Gioco Slime Antistress",
+    "app_summary": "Un gioco offline per fare lo slime su iPhone e iPad, senza pubblicità: un laboratorio di slime digitale in cui i colori si mescolano come vera vernice, più otto giochi antistress rilassanti. Non raccoglie dati personali.",
+    "currency": "EUR",
+    "pop_it": "Tavoletta a bolle",
+    "pop_it_app": "Pop It",
+    "kinetic_sand": "Vassoio di sabbia",
+    "bubble_sheet": "Foglio a bolle",
+    "anchor_parents": "genitori",
+    "og_image": "assets/img/og-image-it.png",
+    "og_image_alt": "Yumuş: uno slime lilla e la scritta «Scarica su App Store»",
+    "og_line1": "Gioco di slime offline con colori",
+    "og_line2": "che si fondono. Senza pubblicità.",
+    "coming_soon": "Scarica su App Store",
+    "skip": "Vai al contenuto",
+    "nav_label": "Menu principale",
+    "home_label": "pagina iniziale",
+    "nav_guide": "Fare lo slime",
+    "nav_types": "Tipi",
+    "nav_videos": "Video",
+    "nav_guide_long": "Come fare lo slime",
+    "nav_types_long": "Tipi di slime",
+    "nav_videos_long": "Video slime",
+    "lang_menu_label": "Lingua",
+    "crumb_home": "Home",
+    "crumbs_label": "Ti trovi qui",
+    "footer_tagline": "Un gioco per fare lo slime senza pubblicità, senza abbonamenti e senza raccolta di dati.",
+    "footer_nav_label": "Menu a piè di pagina",
+    "footer_press": "Stampa",
+    "footer_privacy": "Privacy (in inglese)",
+    "footer_support": "Assistenza (in inglese)",
+    "footer_contact": "Contatti",
+    "footer_note": "Questo sito non usa cookie, né strumenti di analisi, né richieste a terze parti.",
+    "footer_trademarks": "Apple, App Store, iPhone e iPad sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi.",
+    "cta_title": "Impasta lo slime con le tue dita",
+    "cta_text": "Yumuş si scarica gratis: niente pubblicità, niente abbonamento e non serve Internet.",
+    "cta_button": "Scarica su App Store",
+    "videos_list_label": "Video slime",
+    "videos_h1": "Video slime",
+    "videos_lead": "Brevi video di slime soddisfacenti, registrati sullo schermo di Yumuş: una pioggia di colori, la preparazione di uno slime, 12 texture, il taglio del sapone e un vassoio di sabbia.",
+    "videos_about_h2": "Come sono stati fatti questi video?",
+    "videos_about_body": "<p>Sono tutte registrazioni dello schermo di Yumuş nel simulatore di iPad; l'interfaccia è stata ritagliata e non c'è audio. In alcuni video una parte è stata accelerata o rallentata, e la pagina di quel video lo indica. Non ci sono slime, colori, sapone o sabbia veri: tutto ciò che vedi è la simulazione in tempo reale dell'app.</p><p>Nell'app ogni tocco ha il suo suono e la sua vibrazione. Se vuoi fare uno slime vero, leggi le ricette sicure e le avvertenze nella pagina <a href=\"{{link_guide}}\">come fare lo slime</a>.</p>",
+    "video_note": "Registrazione dello schermo dell'app, senza audio",
+    "video_back": "← Tutti i video slime",
+    "video_slug_make": "fare-lo-slime",
+    "video_slug_types": "texture-dello-slime",
+    "video_slug_soap": "taglio-del-sapone",
+    "video_slug_sand": "vassoio-di-sabbia"
+  },
+  "pages": {
+    "home": {
+      "out": "it/index.html",
+      "title": "Yumuş: gioco slime per iPhone · Offline, senza pubblicità",
+      "description": "Yumuş: gioco slime per iPhone e iPad, offline e senza pubblicità. Versa il colore, mescola, allunga e piega. Più otto giochi rilassanti; nessun dato raccolto."
+    },
+    "guide": {
+      "out": "it/come-fare-lo-slime/index.html",
+      "crumb": "Come fare lo slime",
+      "title": "Come fare lo slime: nell'app e a casa senza borace",
+      "description": "Come fare lo slime: passo dopo passo nell'app Yumuş, più due ricette senza borace da fare a casa (amido di mais e psillio) con le avvertenze di sicurezza."
+    },
+    "types": {
+      "out": "it/tipi-di-slime/index.html",
+      "crumb": "Tipi di slime",
+      "title": "Tipi di slime: lucido, nuvola, burro, trasparente e altri · Yumuş",
+      "description": "Slime lucido, trasparente, nuvola, burro, valanga, gelatina, ghiacciato, croccante e sabbia: 12 tipi di slime, con cosa si fanno e come si comportano in Yumuş."
+    },
+    "videos": {
+      "out": "it/video-slime/index.html",
+      "crumb": "Video slime",
+      "title": "Video slime soddisfacenti · Yumuş",
+      "description": "Video slime soddisfacenti da Yumuş: pioggia di colori, come si fa lo slime, 12 texture, taglio del sapone e vassoio di sabbia, tutti registrati nell'app."
+    },
+    "press": {
+      "out": "it/stampa/index.html",
+      "crumb": "Stampa",
+      "title": "Stampa e scheda informativa · Yumuş",
+      "description": "Dati verificati su Yumuş: piattaforma, prezzo, privacy, lingue, funzioni, immagini e video. Per la stampa, i recensori e chi compila elenchi di app."
+    }
+  },
+  "videos": {
+    "boya-yagmuru": {
+      "slug": "pioggia-di-colori",
+      "title": "Pioggia di colori: colore e glitter piovono su uno slime",
+      "page_title": "Video slime: pioggia di colori e pieghe · Yumuş",
+      "description": "Colore rosa, turchese e viola piove su uno slime bianco con glitter, perline e schiuma, poi lo si piega in un solo colore. Video slime soddisfacente di Yumuş.",
+      "card": "Colori e glitter cadono goccia a goccia; lo slime viene piegato fino a diventare viola.",
+      "lead": "Sei colori e cinque aggiunte cadono uno dopo l'altro su uno slime bianco. Un dito invisibile li fa vorticare, poi lo slime viene piegato più e più volte, finché diventa di un viola uniforme.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Cosa succede nel video</h2><ol><li><strong>0:00</strong> Uno slime bianco e lucido.</li><li><strong>0:01–0:08</strong> Colore rosa, turchese, lilla, fucsia, celeste e viola; nel frattempo cadono glitter, perline, schiuma, paillettes e charm.</li><li><strong>0:09</strong> I colori si mescolano in un vortice.</li><li><strong>0:12</strong> Lo slime viene piegato da ogni lato (questa parte è accelerata 3,4 volte).</li><li><strong>0:15</strong> Lo slime finito: un viola uniforme, con le aggiunte distribuite ovunque (leggermente rallentato).</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Come farlo nell'app</h2><p>È stato registrato nella modalità vetrina di Yumuş, che nasconde l'interfaccia; colori e aggiunte sono stati versati in punti prestabiliti. Lo stesso slime puoi farlo tu nel Laboratorio: scegli e versa i colori, metti le aggiunte, poi mescola e piega con due dita nell'Area gioco. Tutti i colori e le aggiunte del video sono nella versione gratuita.</p><p>Per i passaggi, vedi <a href=\"{{link_guide}}\">come fare lo slime</a>.</p></section>"
+    },
+    "slime-yapimi": {
+      "slug": "fare-lo-slime",
+      "title": "Fare lo slime: versare, mescolare, decorare",
+      "page_title": "Video come fare lo slime: versa, mescola, decora · Yumuş",
+      "description": "Blu e giallo si mescolano e diventano verde, poi glitter e perline finiscono in uno slime rosa e turchese. Come si fa lo slime in Yumuş, in un breve video.",
+      "card": "Blu e giallo fanno verde; poi arrivano glitter e perline.",
+      "lead": "Due slime veloci: prima si versano il blu e il giallo e lo slime si piega fino a un verde marmorizzato; poi glitter e perline finiscono in uno slime rosa e turchese.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Cosa succede nel video</h2><ol><li><strong>0:00</strong> Su uno slime bianco si versa colore blu, poi giallo.</li><li><strong>0:02</strong> Lo slime viene piegato; i colori si marmorizzano e cominciano a diventare verdi. Dato che i colori si mescolano come vera vernice, blu e giallo fanno verde, non grigio.</li><li><strong>0:07</strong> Un nuovo slime: colore turchese e rosa.</li><li><strong>0:09</strong> Entrano glitter, perline e paillettes, e lo slime viene piegato.</li></ol></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Come farlo nell'app</h2><p>È stato registrato nella schermata del Laboratorio, ritagliando i pulsanti intorno; la velocità non è stata modificata. Nel Laboratorio scegli un colore dallo scaffale e versalo, mescola con il dito e prendi le aggiunte dallo scaffale in basso. Attivatore, Colla e Lozione cambiano la consistenza.</p><p>Tutti i passaggi, più due ricette senza borace da fare a casa, sono nella pagina <a href=\"{{link_guide}}\">come fare lo slime</a>.</p></section>"
+    },
+    "slime-dokulari": {
+      "slug": "texture-dello-slime",
+      "title": "12 texture di slime in un solo video",
+      "page_title": "Video tipi di slime: 12 texture a confronto · Yumuş",
+      "description": "Lucido, trasparente, nuvola, burro, valanga, gelatina, ghiacciato, croccante, sabbia, nuvola di neve, olo trasparente, scintillante: 12 slime a confronto.",
+      "card": "Dal lucido al croccante: 12 texture impastate con lo stesso colore.",
+      "lead": "Lo stesso colore rosa e turchese viene impastato, a turno, in 12 diverse texture di slime. Ognuna si riconosce dalla superficie, dalla lucentezza e da come si comporta quando la impasti.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Le texture del video</h2><ol><li><strong>0:00</strong> Lucido</li><li><strong>0:01</strong> Trasparente</li><li><strong>0:03</strong> Nuvola</li><li><strong>0:05</strong> Burro</li><li><strong>0:07</strong> Valanga</li><li><strong>0:09</strong> Gelatina</li><li><strong>0:11</strong> Ghiacciato</li><li><strong>0:13</strong> Croccante</li><li><strong>0:15</strong> Slime sabbia</li><li><strong>0:17</strong> Nuvola di neve</li><li><strong>0:19</strong> Olo trasparente</li><li><strong>0:21</strong> Scintillante</li></ol><p>Le prime cinque sono gratuite; le altre sette arrivano con Yumuş Plus. Gli slime nuvola e burro si strappano in alcuni punti quando li impasti, proprio come quelli veri.</p></section><section class=\"doc-section\" aria-labelledby=\"v-how\"><h2 id=\"v-how\">Sulle texture</h2><p>Registrato in modalità vetrina, senza modificare la velocità; ogni texture appare per qualche secondo. Con cosa si fa ogni texture nella realtà e come si comporta nell'app lo trovi nella pagina <a href=\"{{link_types}}\">tipi di slime</a>.</p></section>"
+    },
+    "sabun-kesme": {
+      "slug": "taglio-del-sapone",
+      "title": "Taglio del sapone (ASMR)",
+      "page_title": "Video taglio del sapone (ASMR) · Yumuş",
+      "description": "Una saponetta rosa alle rose viene tagliata a fette con un coltello e ogni fetta cade sul tagliere. Video rilassante di taglio del sapone dal Tagliere di Yumuş.",
+      "card": "Una saponetta alle rose viene affettata; le fette cadono sul tagliere.",
+      "lead": "Una saponetta rosa alle rose, con una scritta in rilievo, viene tagliata a fette sottili con un coltello; ogni fetta si ribalta sul tagliere per il suo stesso peso.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Tagliere</h2><p>Il Tagliere è uno degli otto giochi rilassanti di Yumuş. La versione gratuita ha sapone alla rosa e alla lavanda, una spugna e una lama liscia, e scegli tu fette sottili, medie o spesse. Yumuş Plus aggiunge blocchi a favo di miele, di vetro e di marmo, spugne blu e verdi, un blocco di sabbia, gesso, una lama ondulata, un taglia filo e una mandolina.</p><p>Il video è senza audio; nell'app ogni materiale ha il suo suono di taglio. È stato registrato con la riproduzione automatica, senza modificare la velocità.</p></section><section class=\"doc-section\" aria-labelledby=\"v-safe\"><h2 id=\"v-safe\">Sul taglio del sapone vero</h2><p>I video di taglio del sapone che si trovano online usano coltelli veri, pericolosi per i bambini. In Yumuş sia il coltello sia il sapone sono digitali.</p></section>"
+    },
+    "kum-tablasi": {
+      "slug": "vassoio-di-sabbia",
+      "title": "Disegnare motivi in un vassoio di sabbia",
+      "page_title": "Video vassoio di sabbia: disegni nella sabbia · Yumuş",
+      "description": "Un bastoncino disegna cerchi nella sabbia e un'asta rotante livella di nuovo la superficie. Un video rilassante dal gioco Vassoio di sabbia di Yumuş.",
+      "card": "Nella sabbia si disegnano cerchi; un'asta rotante la livella.",
+      "lead": "Su un vassoio rotondo, un bastoncino disegna cerchi e onde nella sabbia; poi l'asta rotante livella di nuovo la sabbia.",
+      "body": "<section class=\"doc-section\" aria-labelledby=\"v-what\"><h2 id=\"v-what\">Vassoio di sabbia</h2><p>Nel Vassoio di sabbia disegni nella sabbia con il dito: la sabbia si accumula davanti al bastoncino e si spiana dietro. La versione gratuita ha un colore di sabbia e 3 vassoi (cerchio, quadrato, esagono). Yumuş Plus aggiunge 9 colori di sabbia, vassoi a cuore e a stella, bordi di bambù, marmo e vetro, aste doppie e a spirale e una modalità notte.</p><p>Il video è senza audio e la velocità non è stata modificata; nell'app senti il fruscio della sabbia.</p></section>"
+    }
+  }
+}

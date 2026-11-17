@@ -1,6 +1,6 @@
 # Yumuş web sitesi
 
-Yumuş'un (çocuklar için reklamsız, aboneliksiz, veri toplamayan slime ve rahatlama uygulaması) tanıtım, gizlilik ve destek sayfaları. Statik HTML + CSS; tek JavaScript dosyası ana sayfadaki slime'ı dokunmaya ve sürüklemeye tepki verir hale getirir (`assets/js/slime.js`, yay simülasyonu, "hareketi azalt" ayarına uyar). Çerez, analitik ve üçüncü taraf istek yok. GitHub Pages ile `main` dalının kökünden yayınlanır.
+Yumuş'un (çocuklar için reklamsız, aboneliksiz, veri toplamayan slime ve rahatlama uygulaması) tanıtım, rehber (slime nasıl yapılır, slime çeşitleri), video, basın, gizlilik ve destek sayfaları; TR, EN, DE, FR, IT, ES. SEO ve GEO kararları: [SEO.md](SEO.md). Statik HTML + CSS; tek JavaScript dosyası ana sayfadaki slime'ı dokunmaya ve sürüklemeye tepki verir hale getirir (`assets/js/slime.js`, yay simülasyonu, "hareketi azalt" ayarına uyar). Çerez, analitik ve üçüncü taraf istek yok. GitHub Pages ile `main` dalının kökünden yayınlanır.
 
 ## App Store Connect adresleri
 
@@ -17,32 +17,37 @@ Bu yolları değiştirmeyin; App Store Connect bunlara bağlanır.
 
 | Yol | İçerik |
 | --- | --- |
-| `index.html`, `en/index.html` | Tanıtım sayfası (TR varsayılan, EN `/en/` altında) |
+| `index.html`, `en/`, `de/`, `fr/`, `it/`, `es/` | Tanıtım sayfası (TR kökte, diğer diller kendi klasöründe) |
+| `slime-nasil-yapilir/`, `slime-cesitleri/`, `slime-videolari/`, `basin/` (+ dillerdeki karşılıkları) | Rehberler, video dizini ve 5 video sayfası, basın |
 | `gizlilik/`, `en/privacy/` | Gizlilik politikası |
 | `destek/`, `en/support/` | Sık sorulanlar ve iletişim |
-| `404.html`, `robots.txt`, `sitemap.xml` | GitHub Pages hata sayfası, tarayıcı dosyaları |
+| `404.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `<anahtar>.txt` | GitHub Pages hata sayfası, tarayıcı dosyaları, yapay zekâ özeti, IndexNow anahtarı |
+| `assets/video/` | Uygulamadan kesilmiş videolar (MP4), posterler (JPEG, WebP) |
+| `assets/img/textures/` | 12 slime dokusunun karesi (WebP) |
 | `favicon.svg`, `favicon.png`, `apple-touch-icon.png` | Simgeler |
 | `assets/css/site.css` | Tüm stiller; renk ve yüzey token'ları `yumus-handoff/docs/01` ile aynı |
 | `assets/fonts/` | Fredoka ve Nunito (SIL OFL 1.1, lisans dosyaları yanında), siteden sunulur |
 | `assets/img/layers/` | Uygulamanın render katmanları (slime, şişe, pop it, mıknatıs…), WebP |
 | `assets/img/shots/` | iPhone 17 Pro simülatöründen ekran görüntüleri, WebP |
 | `assets/img/og-image-tr.png`, `og-image-en.png` | Paylaşım görselleri (1200×630) |
-| `src/` | Sayfa şablonları ve `site.json` (adlar, metinler, sayfa listesi) |
-| `tools/build.py` | `src/`'den sayfaları üretir (yalnızca Python standart kütüphanesi) |
+| `src/` | `site.json` (ayarlar, sayfa grupları, olgular, yasak ifadeler), `i18n/<dil>.json` (metinler, adresler, başlıklar, video metinleri), `pages/` (şablonlar), `partials/`, `llms.txt` şablonu |
+| `tools/build.py` | `src/`'den sayfaları, sitemap, robots, llms.txt ve JSON-LD'yi üretir ve denetler (yalnızca Python standart kütüphanesi) |
+| `tools/web-videos.swift`, `tools/videos.json` | Siteye konan videoları uygulamanın simülatör kayıtlarından keser (macOS) |
+| `scripts/indexnow.sh` | Yayından sonra değişen sayfaları Bing/Yandex'e bildirir |
 | `tools/og-image.swift` | Paylaşım görsellerini katmanlardan ve fontlardan üretir (macOS) |
 
 **Kök dizindeki HTML dosyaları üretilmiş dosyalardır; elle düzenlemeyin.** Değişiklikleri `src/` altında yapıp derleyin.
 
 ## Ad değişikliği (marka kararı)
 
-Uygulama adı ("Yumuş") ve "Pop It" / "Kinetik Kum" adları henüz yer tutucu. Her dil için tek yerde durur: `src/site.json` → `strings.tr` ve `strings.en` içindeki `app`, `plus`, `pop_it`, `kinetic_sand`. Değiştirdikten sonra:
+Uygulama adı her dil için tek yerde durur: `src/i18n/<dil>.json` → `strings` içindeki `app`, `plus`. Oyuncak adları mağaza metinleriyle aynıdır (`pop_it` = "Patlatma tablası", `kinetic_sand` = "Kum Tablası"; marka içeren "Pop It", "Kinetic Sand", "Bubble Wrap" derlemede reddedilir). Yalnızca gizlilik metni uygulamadaki adı (`pop_it_app` = "Pop It") kullanır. Değiştirdikten sonra:
 
 ```bash
-python3 -I tools/build.py        # sayfaları, sitemap ve robots dosyalarını yeniden üretir
+python3 -I tools/build.py        # sayfaları, sitemap, robots ve llms.txt dosyalarını yeniden üretir
 swift tools/og-image.swift       # paylaşım görsellerini yeni adla yeniden çizer
 ```
 
-`site.json` içindeki metinler HTML'e olduğu gibi girer; `&`, `<` ve `"` kullanırsanız HTML karşılıklarını yazın. Türkçe metinlerde ada ek getirilmedi ("Yumuş'ta" gibi), yeni ad hangi ünlüyle biterse bitsin cümleler bozulmaz. Uygulama içi ekran görüntülerindeki ad ve sabun üstündeki kabartma yazı yeni yapıdan yeniden alınmalı.
+`i18n/*.json` içindeki metinler HTML'e olduğu gibi girer; `&`, `<` ve `"` kullanırsanız HTML karşılıklarını yazın. Türkçe metinlerde ada ek getirilmedi ("Yumuş'ta" gibi), yeni ad hangi ünlüyle biterse bitsin cümleler bozulmaz. Uygulama içi ekran görüntülerindeki ad ve sabun üstündeki kabartma yazı yeni yapıdan yeniden alınmalı.
 
 ## Yerelde önizleme
 
@@ -79,6 +84,8 @@ ve destek sayfası bu bağlantıyı kullanır; paylaşım görsellerindeki rozet
 ## Kurallar
 
 - Üçüncü taraf istek yok: font, görsel ve stil bu depodan gelir. CSP (`default-src 'self'`) satır içi stil ve betiğe izin vermez; `style=""` ve `<script>` eklemeyin.
-- Gizlilik metni `yumus-handoff/docs/11` §4 taslağına dayanır; uygulamanın veri davranışı değişirse (ağ, analitik, yeni izin) bu sayfa da aynı gün güncellenmeli ve "Son güncelleme" tarihi `src/pages/*/gizlilik.html` / `privacy.html` içinde değiştirilmeli.
+- JSON-LD (`<script type="application/ld+json">`) veri bloğudur, CSP'yi etkilemez; çalıştırılan satır içi betik eklemeyin.
+- Gizlilik metni `yumus-handoff/docs/11` §4 taslağına dayanır; uygulamanın veri davranışı değişirse (ağ, analitik, yeni izin) bu sayfa da aynı gün güncellenmeli; "Son güncelleme" `src/pages/*/gizlilik.html` / `privacy.html` içinde, makine tarihi `site.json → shared.privacy_updated_iso`.
+- Tariflerde (slime nasıl yapılır) yalnızca boraks, borik asit, lens solüsyonu ve tutkal içermeyen tarifler; miktar, uyarı ve kaynaklar 6 dilde aynı tutulur.
 - Ücretsiz/Plus tablosu `docs/06` ile aynı tutulur; yapılmamış öğeler (docs/06'da `*` ile işaretli) listelenmez.
 - Renkler `docs/01` token'larıdır; metin kontrastı süt zemin ve oyun kartlarında ≥ 4.5:1.

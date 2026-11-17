@@ -27,13 +27,16 @@ struct Copy {
     let pill: String
 }
 
-/// Texts come from src/site.json, so a rename only touches that file.
+/// Texts come from src/i18n/<lang>.json for every language in src/site.json, so a rename only touches those files.
 let copies: [Copy] = {
-    let data = try! Data(contentsOf: root.appendingPathComponent("src/site.json"))
-    let site = try! JSONSerialization.jsonObject(with: data) as! [String: Any]
-    let strings = site["strings"] as! [String: [String: String]]
-    return ["tr", "en"].map { lang in
-        let text = strings[lang]!
+    let siteData = try! Data(contentsOf: root.appendingPathComponent("src/site.json"))
+    let site = try! JSONSerialization.jsonObject(with: siteData) as! [String: Any]
+    let languages = (site["languages"] as! [[String: Any]]).map { $0["code"] as! String }
+    return languages.compactMap { lang in
+        let url = root.appendingPathComponent("src/i18n/\(lang).json")
+        guard let data = try? Data(contentsOf: url),
+              let file = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let text = file["strings"] as? [String: String] else { return nil }
         return Copy(file: "og-image-\(lang).png", headline: text["app"]!, line1: text["og_line1"]!,
                     line2: text["og_line2"]!, pill: text["coming_soon"]!)
     }
