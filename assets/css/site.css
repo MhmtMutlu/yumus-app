@@ -1374,7 +1374,7 @@ main:focus {
 
 .site-footer__inner {
   display: grid;
-  gap: 28px;
+  gap: 24px;
 }
 
 .site-footer__brand {
@@ -1398,8 +1398,11 @@ main:focus {
 }
 
 .site-footer__tagline {
+  max-width: 64ch;
+  text-wrap: pretty;
   color: var(--ink-2);
   font-size: 0.9375rem;
+  line-height: 1.5;
 }
 
 .site-footer__links {
@@ -1432,19 +1435,10 @@ main:focus {
 .site-footer__legal {
   display: grid;
   gap: 4px;
+  padding-top: 20px;
+  border-top: 1.5px solid var(--hairline);
   color: var(--ink-2);
   font-size: 0.875rem;
-}
-
-@media (min-width: 860px) {
-  .site-footer__inner {
-    grid-template-columns: 1fr auto;
-    align-items: center;
-  }
-
-  .site-footer__legal {
-    grid-column: 1 / -1;
-  }
 }
 
 /* ---------- Motion ---------- */
