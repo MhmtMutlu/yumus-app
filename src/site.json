@@ -13,7 +13,7 @@
     "company_url": "https://mm-apps.com/",
     "year": "2026",
     "updated_iso": "2026-11-17",
-    "privacy_updated_iso": "2026-11-14",
+    "privacy_updated_iso": "2026-12-20",
     "published_iso": "2026-11-17"
   },
 
@@ -42,8 +42,8 @@
     { "id": "types", "kind": "article", "src": "pages/{lang}/types.html", "parent": "home" },
     { "id": "videos", "kind": "videos", "src": "pages/videos.html", "parent": "home" },
     { "id": "press", "kind": "about", "src": "pages/{lang}/press.html", "parent": "home" },
-    { "id": "support", "kind": "faq", "parent": "home", "updated": "2026-11-14" },
-    { "id": "privacy", "kind": "legal", "parent": "home", "updated": "2026-11-14" }
+    { "id": "support", "kind": "faq", "parent": "home", "updated": "2026-12-20" },
+    { "id": "privacy", "kind": "legal", "parent": "home", "updated": "2026-12-20" }
   ],
 
   "videos": [
